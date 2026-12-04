@@ -1,0 +1,44 @@
+{
+ "claims": {
+  "K": 1,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 6,
+  "ram_static": 0,
+  "succ_cert": 1.0,
+  "succ_model": 1.0,
+  "theta": 0.0,
+  "thumb_max_instr": 10,
+  "thumb_rodata": 550,
+  "thumb_text": 34,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "taxi",
+  "idx": 0
+ },
+ "files": {
+  "controller.c": "82b05c93037253f25091f6f312517bfff9ef778852349f56b6cbb05fde8cf4f2",
+  "controller.json": "3274159d67fe3d44e924c403c355ef197ef8dd74ee70d80cb3d6409b85799cbb",
+  "edges.json": "459189c3044d1b1660a980ca65d9aa4e5a4edf6c57dac510dcc995b866f21452"
+ },
+ "name": "taxi_B_204",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "9800558533371fe0d183b68d84c7f4e24e2ae5cceaaa4759935870a47cf8f653"
+ }
+}

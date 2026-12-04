@@ -1,0 +1,15 @@
+{
+ "T2": {
+  "cases": 300,
+  "invalid": 221,
+  "benign": 79,
+  "defects": [],
+  "verified_with_invalid_store": 0,
+  "t_max": 0.38,
+  "cli_contract_bad": 0
+ },
+ "T3": {
+  "ok": 50,
+  "n": 50
+ }
+}

@@ -1,0 +1,27 @@
+{'seed': 4, 'inst': 0, 'key': 't0', 'states': 7, 'n_obs': 10, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 91, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 0, 'key': 'q25', 'states': 4, 'n_obs': 10, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 52, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 1, 'key': 't0', 'states': 7, 'n_obs': 10, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 91, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 1, 'key': 'q25', 'states': 5, 'n_obs': 10, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 65, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 3, 'key': 't0', 'states': 6, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 84, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 3, 'key': 'q25', 'states': 4, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 56, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 5, 'key': 't0', 'states': 6, 'n_obs': 9, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 72, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 5, 'key': 'q25', 'states': 5, 'n_obs': 9, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 60, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 6, 'key': 't0', 'states': 5, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 70, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 6, 'key': 'q25', 'states': 4, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 56, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 7, 'key': 't0', 'states': 7, 'n_obs': 13, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 112, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 7, 'key': 'q25', 'states': 7, 'n_obs': 13, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 112, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 8, 'key': 't0', 'states': 7, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 98, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 8, 'key': 'q25', 'states': 6, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 84, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 10, 'key': 't0', 'states': 3, 'n_obs': 9, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 36, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 10, 'key': 'q25', 'states': 2, 'n_obs': 9, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 24, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 11, 'key': 't0', 'states': 3, 'n_obs': 9, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 36, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 11, 'key': 'q25', 'states': 2, 'n_obs': 9, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 24, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 12, 'key': 't0', 'states': 3, 'n_obs': 7, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 30, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 12, 'key': 'q25', 'states': 2, 'n_obs': 7, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 20, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 16, 'key': 't0', 'states': 4, 'n_obs': 12, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 60, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 16, 'key': 'q25', 'states': 4, 'n_obs': 12, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 60, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 17, 'key': 't0', 'states': 6, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 84, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 17, 'key': 'q25', 'states': 4, 'n_obs': 11, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 56, 'pair_mismatch': 0, 'loop_diff': 0.0, 'mut_total': 3, 'mut_detected': 3}
+{'seed': 4, 'inst': 22, 'key': 't0', 'states': 5, 'n_obs': 13, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 80, 'pair_mismatch': 0, 'loop_diff': 0.0}
+{'seed': 4, 'inst': 22, 'key': 'q25', 'states': 4, 'n_obs': 13, 'det': True, 'forbidden': False, 'compiled': True, 'pairs': 64, 'pair_mismatch': 0, 'loop_diff': 0.0}
+done 4 26

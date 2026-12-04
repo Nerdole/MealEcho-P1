@@ -1,0 +1,45 @@
+{
+ "claims": {
+  "K": 3,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 2,
+  "ram_static": 0,
+  "succ_cert": 1.0,
+  "succ_model": 1.0,
+  "theta": 0.0,
+  "thumb_max_instr": 14,
+  "thumb_rodata": 12,
+  "thumb_text": 50,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "seqmem2",
+  "idx": 3,
+  "which": "test"
+ },
+ "files": {
+  "controller.c": "cbe3359561aab49db1541fef887805200bc83d93e643fca05909a44586ca7330",
+  "controller.json": "4b386bb1149d9748304bc40c132cb0a390a1d48a5dc5f738ebbe168209acf024",
+  "edges.json": "eb5e79a4c8c95dd9b9f734367013e833d2c69270bd464666f1b81ffc0e11ca8a"
+ },
+ "name": "s110_3_t0",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "561fe5ab2bed86f103e5cf140595d2fcb2907f546068f80508d4d3de43e21da0"
+ }
+}

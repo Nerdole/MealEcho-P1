@@ -1,0 +1,52 @@
+{
+ "100": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "101": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 310,
+  "errors_at_risk": 310,
+  "errors_req1": 0,
+  "merge_upto": 7,
+  "events_req0": 310,
+  "OR_per_sd": 0.32649199298915127,
+  "p_wald": 0.0,
+  "OR_boot_ci": [
+   0.30619877600306644,
+   0.34232076524724553
+  ],
+  "rule_met": true,
+  "status": "evalue"
+ },
+ "102": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "103": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 32,
+  "errors_at_risk": 32,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "104": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "105": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "summary": {
+  "included": 1,
+  "rule_met": 1
+ }
+}

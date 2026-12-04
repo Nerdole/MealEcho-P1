@@ -1,0 +1,11 @@
+cellules 67 controleurs 469
+R-A21 K=margin22: 469 / 469 | K=margin21 (conditions presentes): 469 / 469 | nrelax egal: 469
+R-A22 succ/cert/touch egaux: 469 / 469
+E1 0.433 E2 0.075
+E3 cellules 49 succ_model=1: 0.102
+E4 0.423 0.634 p 0.9999626062225655
+q=0.1: succ_model marge 0.683 controle 0.858 | K marge 3.67 controle 4.31
+q=0.25: succ_model marge 0.471 controle 0.634 | K marge 2.67 controle 3.91
+q=0.5: succ_model marge 0.235 controle 0.445 | K marge 1.81 controle 3.36
+R-M2: compile 469 / 469 | pair_bad 0 | loop_diff max 0.0 | det 469 | forbidden 0 | mutants 442 detectes 442
+R-CERT ok: 469 / 469 | closure: {'NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN': 161, 'CERTIFIED_REACHABLE_COMPLETE': 308} | champs: {('closure', 'compilation', 'complexity', 'fidelity', 'function', 'generalization', 'implementation', 'policy', 'task')}

@@ -1,0 +1,93 @@
+{
+ "claims": {
+  "K": 4,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 0.5,
+  "succ_model": 0.5,
+  "theta": 0.12066609718474708,
+  "thumb_max_instr": 15,
+  "thumb_rodata": 80,
+  "thumb_text": 54,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.25
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 501
+ },
+ "files": {
+  "controller.c": "b89d8ceda58770c2b188c08e8de36112a571919a119a6d4ae8aaa9a0c6244f6a",
+  "controller.json": "fa22b277a6e562d5990d015320f12d6e1bd41430756f7c40bee32b2c2cee6700",
+  "edges.json": "cfdbb714702fee171bf083f1963abfeac02cb426fdff37e9e1945b949d4ab941"
+ },
+ "name": "b4_0_q25",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "6e4f4aa3648839f0c32b842177d49e84737d1d360fa7ad4cbeb5a9adc2f2a439"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN",
+  "domain": {
+   "hash": "8749ed5df2945f890b98dcb43ca5263f1a74d3100ebf9330a90b500925e59eb6",
+   "kind": "explicit",
+   "n_starts": 4,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 26,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": true
+ }
+}

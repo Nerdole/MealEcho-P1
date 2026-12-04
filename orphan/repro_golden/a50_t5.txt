@@ -1,0 +1,2 @@
+T5 : 246 / 246 | exemples d'erreurs: []
+regle A49 rejouee (rapport stock, avec bloc portee 'non declaree') : 246 / 246 []

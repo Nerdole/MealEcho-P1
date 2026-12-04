@@ -1,0 +1,3 @@
+cas 700 | defauts 0 | authenticity VERIFIED sur cas alteres: 0 | verdict PASS sur cas alteres: 0
+statuts authenticity: {'INVALID': 668, 'MISMATCH': 32} | temps max 1.34
+VERIFIED: []

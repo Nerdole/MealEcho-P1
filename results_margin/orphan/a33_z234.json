@@ -1,0 +1,14 @@
+{
+ "Z2": {
+  "n": 44,
+  "bad1": [],
+  "bad2": []
+ },
+ "Z3_unmodified": true,
+ "Z3_mutations": "40/40",
+ "Z3_restored": true,
+ "Z3_manifest_alterations": "10/10",
+ "Z3_final_state": true,
+ "Z4_invalid_versions": "10/10",
+ "Z4_valid": "legacy 206/206 + versionnes 20/20"
+}

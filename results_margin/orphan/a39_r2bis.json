@@ -1,0 +1,227 @@
+{
+ "100": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "101": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 303,
+  "errors_at_risk": 303,
+  "errors_req1": 0,
+  "merge_upto": 7,
+  "events_req0": 303,
+  "OR_per_sd": 0.3424638644251105,
+  "p_wald": 0.0,
+  "OR_boot_ci": [
+   0.3208273335049479,
+   0.3595168812626958
+  ],
+  "rule_met": true,
+  "status": "evalue"
+ },
+ "102": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "103": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 29,
+  "errors_at_risk": 29,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "104": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "105": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "106": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "107": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "108": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "109": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 1217,
+  "errors_at_risk": 1217,
+  "errors_req1": 0,
+  "merge_upto": 3,
+  "events_req0": 1217,
+  "OR_per_sd": 0.21388480465044415,
+  "p_wald": 0.0,
+  "OR_boot_ci": [
+   0.20189144240426457,
+   0.22278732205995164
+  ],
+  "rule_met": true,
+  "status": "evalue"
+ },
+ "110": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 365,
+  "errors_at_risk": 365,
+  "errors_req1": 0,
+  "merge_upto": 4,
+  "events_req0": 365,
+  "OR_per_sd": 0.35944411692247913,
+  "p_wald": 0.0,
+  "OR_boot_ci": [
+   0.34192307828360174,
+   0.37013910010976686
+  ],
+  "rule_met": true,
+  "status": "evalue"
+ },
+ "111": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "112": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "113": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 257,
+  "errors_at_risk": 257,
+  "errors_req1": 0,
+  "merge_upto": 7,
+  "events_req0": 257,
+  "OR_per_sd": 0.3682951104051081,
+  "p_wald": 0.0,
+  "OR_boot_ci": [
+   0.35141975086591826,
+   0.381375341910402
+  ],
+  "rule_met": true,
+  "status": "evalue"
+ },
+ "114": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "115": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "116": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 1314,
+  "errors_at_risk": 1314,
+  "errors_req1": 1314,
+  "status": "non evaluable (< 50 evenements a req_t=0)"
+ },
+ "117": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "118": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "119": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "120": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 1,
+  "errors_at_risk": 1,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "121": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "122": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "123": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 9,
+  "errors_at_risk": 9,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "124": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "125": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "126": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 7,
+  "errors_at_risk": 7,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "127": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "128": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "129": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 0,
+  "errors_at_risk": 0,
+  "status": "non evaluable (< 50 erreurs)"
+ },
+ "summary": {
+  "included": 4,
+  "rule_met": 4
+ }
+}

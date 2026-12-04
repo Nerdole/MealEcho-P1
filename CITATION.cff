@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Mealecho: compiling a learned recurrent policy into a verifiable embedded controller"
+type: software
+authors:
+  - family-names: "Bena"
+    given-names: "Sami"
+license: MIT
+abstract: "Research prototype. Compiles the behaviour of a learned GRU policy into a small Mealy automaton, generates C for it, and ships it as a signed package with a recomputable certificate. Not a product, not safety-certified."
+keywords:
+  - mealy automata
+  - recurrent neural networks
+  - verification
+  - embedded systems

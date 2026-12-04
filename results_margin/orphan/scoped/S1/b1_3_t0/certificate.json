@@ -1,0 +1,233 @@
+{
+ "claims": {
+  "K": 7,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 1.0,
+  "succ_model": 1.0,
+  "theta": 0.0,
+  "thumb_max_instr": 18,
+  "thumb_rodata": 154,
+  "thumb_text": 60,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 504
+ },
+ "files": {
+  "controller.c": "bc710e62e62c6487f76a71836ff20dfe3c29dcb62f0a581ee79e1eeacb08de41",
+  "controller.json": "871f602c31c88dbf9475cb1ad2616574812734f40b370fa28d582f17091a6baa",
+  "edges.json": "9fe56afa7388b0c9aa1a47c797a3bb348cc61eb8e2b639a9d8bd689d86e19adc"
+ },
+ "name": "b1_3_t0",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "4a2eb38854a93527fcbec1eb82341219102653b43e3297289f6937004ee606c9"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN",
+  "domain": {
+   "hash": "bc29169c373f1b1c7ca727eac68d8ad3199d16a91d1c9bbf78b6768f0d3849ce",
+   "kind": "explicit",
+   "n_starts": 24,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     3,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     3,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 36,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": true
+ }
+}

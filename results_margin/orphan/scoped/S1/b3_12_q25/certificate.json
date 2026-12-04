@@ -1,0 +1,107 @@
+{
+ "claims": {
+  "K": 2,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 0.5,
+  "succ_model": 0.5,
+  "theta": 0.25640386535464527,
+  "thumb_max_instr": 15,
+  "thumb_rodata": 28,
+  "thumb_text": 52,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 513
+ },
+ "files": {
+  "controller.c": "7321a1307e7a8633b714f281b05b2bb59d46254ec8825416c6b4b45bd4992f6a",
+  "controller.json": "38dce6deaff802bcaf709e935d138b621bb0e4f62b7a1888b585118b15c93e12",
+  "edges.json": "87017af2e750559c6be7211ceff6c4df76cc68d9e1fc1d6710cdc868b480d628"
+ },
+ "name": "b3_12_q25",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "c9d281f424114de44ab78063e9e85c1b12f676ec1dfe649982212841e193d3e7"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN",
+  "domain": {
+   "hash": "0d5719b72495ea530d26fa6abdbe01cf7b96a5e7fdaa5c6b6685016aded71c39",
+   "kind": "explicit",
+   "n_starts": 6,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     2,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 12,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": true
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "verdict": "PASS",
+ "claims": {
+  "authenticity": {
+   "status": "VERIFIED",
+   "detail": "signature valide et charge utile = fichiers reels"
+  },
+  "schema": {
+   "status": "VERIFIED",
+   "detail": ""
+  },
+  "integrity": {
+   "status": "VERIFIED",
+   "detail": ""
+  },
+  "c_regeneration": {
+   "status": "VERIFIED",
+   "detail": ""
+  },
+  "fidelity_edges": {
+   "status": "VERIFIED",
+   "detail": "2043 aretes"
+  },
+  "no_forbidden_deps": {
+   "status": "VERIFIED",
+   "detail": ""
+  },
+  "sandbox": {
+   "status": "VERIFIED",
+   "detail": "travailleur confine (Landlock ABI 7)"
+  },
+  "function": {
+   "status": "VERIFIED",
+   "detail": ""
+  },
+  "closure": {
+   "status": "VERIFIED",
+   "detail": ""
+  },
+  "compilation_host": {
+   "status": "VERIFIED",
+   "detail": "323 couples"
+  },
+  "timing": {
+   "status": "NOT_CLAIMED_COMPUTED",
+   "detail": "borne calculee (non revendiquee): W=0 17 cycles, W=5 62 cycles"
+  },
+  "implementation_thumb": {
+   "status": "VERIFIED",
+   "detail": "emule Cortex-M4 (Unicorn), 34+640 o, 11 instr max"
+  },
+  "minimality": {
+   "status": "VERIFIED",
+   "detail": "K = 1"
+  },
+  "fidelity_to_policy": {
+   "status": "NOT_VERIFIABLE_FROM_BUNDLE",
+   "detail": "edges.json provient-il du GRU ? necessite le modele"
+  },
+  "generalization": {
+   "status": "NOT_TESTED",
+   "detail": ""
+  }
+ },
+ "seconds": 0.38,
+ "verifier_version": "1.0",
+ "formats_supported": [
+  1
+ ],
+ "format_version_seen": null
+}

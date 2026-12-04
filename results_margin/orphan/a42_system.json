@@ -1,0 +1,127 @@
+{
+ "0": {
+  "verify": "PASS",
+  "tau": 18.643134064124098,
+  "test_fail_streams": 545,
+  "gru_success": 0.97275,
+  "ctrl_success": 1.0,
+  "sys_success": 1.0,
+  "sys_fail_streams": 0,
+  "sys_success_ci": [
+   0.9998079568876411,
+   1.0
+  ],
+  "switched_streams": 0.07875,
+  "healthy_switched": 0.052942688254947315,
+  "steps_under_ctrl": 0.0259890625,
+  "ctrl_touched": 0.0,
+  "sys_fail_after_miss": 0,
+  "status": "evalue",
+  "ok": true
+ },
+ "101": {
+  "verify": "PASS",
+  "tau": 15.648664994130495,
+  "test_fail_streams": 333,
+  "gru_success": 0.98335,
+  "ctrl_success": 1.0,
+  "sys_success": 1.0,
+  "sys_fail_streams": 0,
+  "sys_success_ci": [
+   0.9998079568876411,
+   1.0
+  ],
+  "switched_streams": 0.0634,
+  "healthy_switched": 0.04754156709208319,
+  "steps_under_ctrl": 0.012521875,
+  "ctrl_touched": 0.0,
+  "sys_fail_after_miss": 0,
+  "status": "evalue",
+  "ok": true
+ },
+ "109": {
+  "verify": "PASS",
+  "tau": 16.697066275511528,
+  "test_fail_streams": 1259,
+  "gru_success": 0.93705,
+  "ctrl_success": 1.0,
+  "sys_success": 1.0,
+  "sys_fail_streams": 0,
+  "sys_success_ci": [
+   0.9998079568876411,
+   1.0
+  ],
+  "switched_streams": 0.10945,
+  "healthy_switched": 0.049623819433328,
+  "steps_under_ctrl": 0.0324375,
+  "ctrl_touched": 0.0,
+  "sys_fail_after_miss": 0,
+  "status": "evalue",
+  "ok": true
+ },
+ "110": {
+  "verify": "PASS",
+  "tau": 18.728833028590792,
+  "test_fail_streams": 353,
+  "gru_success": 0.98235,
+  "ctrl_success": 1.0,
+  "sys_success": 1.0,
+  "sys_fail_streams": 0,
+  "sys_success_ci": [
+   0.9998079568876411,
+   1.0
+  ],
+  "switched_streams": 0.05475,
+  "healthy_switched": 0.03776658013946149,
+  "steps_under_ctrl": 0.0160234375,
+  "ctrl_touched": 0.0,
+  "sys_fail_after_miss": 0,
+  "status": "evalue",
+  "ok": true
+ },
+ "113": {
+  "verify": "PASS",
+  "tau": 15.528901868035202,
+  "test_fail_streams": 242,
+  "gru_success": 0.9879,
+  "ctrl_success": 1.0,
+  "sys_success": 0.99995,
+  "sys_fail_streams": 1,
+  "sys_success_ci": [
+   0.9997168021471904,
+   0.9999911739447619
+  ],
+  "switched_streams": 0.06395,
+  "healthy_switched": 0.0525356817491649,
+  "steps_under_ctrl": 0.01283125,
+  "ctrl_touched": 0.0,
+  "sys_fail_after_miss": 1,
+  "status": "evalue",
+  "ok": true
+ },
+ "116": {
+  "verify": "PASS",
+  "tau": 15.368723882337882,
+  "test_fail_streams": 1341,
+  "gru_success": 0.93295,
+  "ctrl_success": 1.0,
+  "sys_success": 1.0,
+  "sys_fail_streams": 0,
+  "sys_success_ci": [
+   0.9998079568876411,
+   1.0
+  ],
+  "switched_streams": 0.10345,
+  "healthy_switched": 0.039016024438608715,
+  "steps_under_ctrl": 0.0373078125,
+  "ctrl_touched": 0.0,
+  "sys_fail_after_miss": 0,
+  "status": "evalue",
+  "ok": true
+ },
+ "summary": {
+  "evaluable": 6,
+  "ok": 6,
+  "verdict": "SUCCES"
+ }
+}

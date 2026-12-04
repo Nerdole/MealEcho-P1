@@ -1,0 +1,26 @@
+/* Genere par orphan.compilation.c -- ne pas editer. Automate de Mealy : 4 etats x 6 observations. */
+#include <stdint.h>
+#define B3_20_T0_N_STATES 4
+#define B3_20_T0_N_OBS 6
+#define B3_20_T0_INITIAL 0
+static const uint8_t b3_20_t0_CMD[4][6] = {
+    {0, 0, 0, 1, 1, 0},
+    {0, 0, 0, 0, 2, 0},
+    {0, 0, 1, 0, 0, 0},
+    {0, 0, 0, 1, 0, 0}
+};
+static const uint8_t b3_20_t0_NEXT[4][6] = {
+    {1, 1, 3, 2, 0, 0},
+    {0, 2, 1, 1, 0, 0},
+    {0, 0, 0, 0, 0, 0},
+    {0, 0, 0, 0, 0, 0}
+};
+/* obs hors table : commande 0, etat inchange. */
+unsigned b3_20_t0_initial(void) { return 0u; }
+unsigned b3_20_t0_step(unsigned *state, unsigned obs) {
+    unsigned c;
+    if (obs >= 6u) return 0u;
+    c = b3_20_t0_CMD[*state][obs];
+    *state = b3_20_t0_NEXT[*state][obs];
+    return c;
+}

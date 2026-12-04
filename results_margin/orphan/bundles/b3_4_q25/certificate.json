@@ -1,0 +1,44 @@
+{
+ "claims": {
+  "K": 2,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 0.5,
+  "succ_model": 0.5,
+  "theta": 0.25640386535464527,
+  "thumb_max_instr": 14,
+  "thumb_rodata": 32,
+  "thumb_text": 50,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 505
+ },
+ "files": {
+  "controller.c": "02ee161cfdf0c9cf60fa50b5294a68200f0ea4e3ed2ec7174a4e4eaf6c858bbd",
+  "controller.json": "ab80aaae1cfad3c0ce46674254f955a29c2ae7f2e8b606eef09637fd395661d1",
+  "edges.json": "ff9b7c8742cf05f972c141a083517bbdcb02113eaa91e331f5afed67e1d9f162"
+ },
+ "name": "b3_4_q25",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "c9d281f424114de44ab78063e9e85c1b12f676ec1dfe649982212841e193d3e7"
+ }
+}

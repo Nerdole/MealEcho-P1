@@ -1,0 +1,8 @@
+n 134 certifies S0 104
+P1 S0⊆M == certifie S0 : 134 / 134 | certifies avec S0⊆M: 104 / 104 | non certifies avec S0⊆M: 0
+P2 : 26800 / 26800 divergences par paquet: []
+P3 couverture |M|/|U| (certifies S0): médiane 0.217 min 0.081 max 0.333 ; quartiles [0.143, 0.217, 0.278]
+   S1 couverts |M∩S1|/|S1| médiane 0.333 ; tous paquets: médiane cov 0.213
+P4 causes (départs exclus): {'unk': 24626, 'und': 290, 'both': 306} {'unk': 0.976, 'und': 0.011, 'both': 0.012}
+P5 Spearman |M|/|U| vs det/(K*O) : 0.474 p=3.7e-07
+P6 paires: 67 | M(t0)⊇M(q25): 10 | |M(t0)|>=|M(q25)|: 30 (>: 22 <: 37 )

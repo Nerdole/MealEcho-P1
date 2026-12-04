@@ -1,0 +1,90 @@
+{
+ "ok": 12,
+ "n": 12,
+ "res": [
+  [
+   "A not_after=09-30 | signed_at=2026-09-01",
+   "VERIFIED",
+   "VERIFIED",
+   true,
+   "signature valide (v2) ; signed_at=2026-09-01 declaree par le signatair"
+  ],
+  [
+   "A not_after=09-30 | signed_at=2026-09-30",
+   "VERIFIED",
+   "VERIFIED",
+   true,
+   "signature valide (v2) ; signed_at=2026-09-30 declaree par le signatair"
+  ],
+  [
+   "A not_after=09-30 | signed_at=2026-10-01",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "cle expiree a la date de signature declaree 2026-10-01"
+  ],
+  [
+   "A not_after=09-30 | signed_at=2026-12-01",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "cle expiree a la date de signature declaree 2026-12-01"
+  ],
+  [
+   "A not_after=09-30 | signed_at=2026-12-02",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "signature datee dans le futur (2026-12-02 > date de verification 2026-"
+  ],
+  [
+   "A not_after=09-30 | signed_at=None",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "cle expiree a la date de verification 2026-12-01"
+  ],
+  [
+   "A not_before=06-01 | signed_at=2026-05-31",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "cle pas encore valide a la date de signature declaree 2026-05-31"
+  ],
+  [
+   "A not_before=06-01 | signed_at=2026-06-01",
+   "VERIFIED",
+   "VERIFIED",
+   true,
+   "signature valide (v2) ; signed_at=2026-06-01 declaree par le signatair"
+  ],
+  [
+   "A revoquee | signed_at=2026-01-01",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "cle revoquee (A)"
+  ],
+  [
+   "--pubkey | signed_at=2026-09-01",
+   "VERIFIED",
+   "VERIFIED",
+   true,
+   "signature valide (v2) ; signed_at=2026-09-01 declaree par le signatair"
+  ],
+  [
+   "--pubkey | signed_at=2027-01-01",
+   "MISMATCH",
+   "MISMATCH",
+   true,
+   "signature datee dans le futur (2027-01-01 > date de verification 2026-"
+  ],
+  [
+   "rotation: C signed_at=2026-11-01",
+   "VERIFIED",
+   "VERIFIED",
+   true,
+   "signature valide (v2) ; signed_at=2026-11-01 declaree par le signatair"
+  ]
+ ]
+}

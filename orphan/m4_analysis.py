@@ -1,0 +1,12 @@
+import json, numpy as np
+R = [r for s in (0, 1, 3, 4) for r in json.load(open(f"results_margin/orphan/m4_{s}.json"))]; N = len(R); print("controleurs", N)
+print("1 built:", sum(r["built"] for r in R), "| undefined syms:", sum(r.get("undef", 0) for r in R), "| bl/blx:", sum(r.get("has_call", 0) for r in R), "| VFP:", sum(r.get("has_vfp", 0) for r in R))
+print("2 equiv exhaustive (cible emulee): paires", sum(r["pairs"] for r in R), "ecarts", sum(r["pair_bad"] for r in R), "controleurs sans ecart", sum(r["pair_bad"] == 0 for r in R))
+print("3 boucle fermee: max diff", max(r["loop_diff"] for r in R), "ok<1e-12:", sum(r["loop_diff"] < 1e-12 for r in R))
+print("4 determinisme objet:", sum(r["det"] for r in R), "/", N)
+print("5 RAM statique 0 B:", sum(r["ram_static"] == 0 for r in R), "/", N)
+f = np.array([r["flash"] for r in R]); p = np.array([r["pred_flash"] for r in R]); t = np.array([r["text"] for r in R]); ro = np.array([r["rodata"] for r in R]); mi = np.array([r["max_instr"] for r in R])
+print("6 flash<=2NO+48:", round(float(np.mean(f <= p)), 3), "| .text min/mediane/max", t.min(), int(np.median(t)), t.max(), "| .rodata=2NO:", sum(r["rodata"] == 2 * r["states"] * r["n_obs"] for r in R), "/", N)
+print("  flash min/median/max:", f.min(), int(np.median(f)), f.max(), "| max instr/appel: max", mi.max(), "median", int(np.median(mi)), "| <=25:", round(float(np.mean(mi <= 25)), 3))
+g = np.array([r["gru_weight_bytes"] for r in R]) / f; print("GRU float32 poids seuls:", R[0]["gru_weight_bytes"], "octets | ratio poids/flash controleur: min", round(float(g.min()), 1), "mediane", round(float(np.median(g)), 1), "max", round(float(g.max()), 1))
+for k in ("margin_0.0", "margin_0.25", "control_0.25"): s = [r for r in R if r["key"] == k]; print(k, "flash median", int(np.median([r["flash"] for r in s])), "states median", int(np.median([r["states"] for r in s])))

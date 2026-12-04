@@ -1,0 +1,12 @@
+controleurs 469
+1 built: 469 | undefined syms: 0 | bl/blx: 0 | VFP: 0
+2 equiv exhaustive (cible emulee): paires 20897 ecarts 0 controleurs sans ecart 469
+3 boucle fermee: max diff 0.0 ok<1e-12: 469
+4 determinisme objet: 0 / 469
+5 RAM statique 0 B: 469 / 469
+6 flash<=2NO+48: 0.102 | .text min/mediane/max 16 54 60 | .rodata=2NO: 421 / 469
+  flash min/median/max: 16 108 242 | max instr/appel: max 18 median 15 | <=25: 1.0
+GRU float32 poids seuls: 9556 octets | ratio poids/flash controleur: min 39.5 mediane 88.5 max 597.2
+margin_0.0 flash median 142 states median 4
+margin_0.25 flash median 98 states median 2
+control_0.25 flash median 126 states median 4

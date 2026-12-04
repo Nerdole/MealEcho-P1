@@ -1,0 +1,14 @@
+# Never commit private signing keys or secrets
+*.key.json
+*.key
+*.pem
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Local build / scratch
+hil_build/
+hw_results.bin
+openocd_log.txt
+*.pkl

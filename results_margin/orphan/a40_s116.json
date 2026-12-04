@@ -1,0 +1,31 @@
+{
+ "116": {
+  "crit_mean": 1.0,
+  "gru_fail_streams": 1355,
+  "errors_at_risk": 1355,
+  "errors_other_req": 0,
+  "req_regime": 1,
+  "first_err_t_pct": [
+   12.0,
+   33.0,
+   44.0,
+   54.0,
+   63.0
+  ],
+  "median_margin_at_error": 8.779607191427704,
+  "merge_upto": 1,
+  "events_req0": 1355,
+  "OR_per_sd": 0.13423129897926203,
+  "p_wald": 0.0,
+  "OR_boot_ci": [
+   0.12334882996582076,
+   0.14270345464540238
+  ],
+  "rule_met": true,
+  "status": "evalue"
+ },
+ "summary": {
+  "included": 1,
+  "rule_met": 1
+ }
+}

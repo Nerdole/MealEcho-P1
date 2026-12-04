@@ -1,0 +1,11 @@
+paquets q25: 67 | non calculés par config: {'f0': 0, 'f25': 0, 'f50': 0, 'f100': 0, 'C': 8}
+calculés pour les 5 configs: 59
+P1 reproduction: f0 == A52 S0: 67 / 67 | f100 == A52 S1: 67 / 67
+P2 monotonie: 27 / 59 = 46%
+   c_H médiane f0 0.25 | K médian 2 | ndet médian 16
+   c_H médiane f25 0.667 | K médian 3 | ndet médian 26
+   c_H médiane f50 0.724 | K médian 3 | ndet médian 33
+   c_H médiane f100 0.789 | K médian 3 | ndet médian 36
+P3 médiane(c50-c0) = 0.536 ; médiane(c100-c0) = 0.550 ; rapport 0.97 (seuil 0.25 ; réfutation < 0.10)
+P4 gain contrôle (médiane) 0.567 ; gain S1 (médiane) 0.558 ; différence médiane S1-C: -0.040 (seuil 0.05) ; contrôle >= 80% de S1 (médianes): True
+P5 (A52, 117 calculés) K identique: 42 | gain >= 10 pts: 42 / 42 = 100% | gain médian 47.9 pts

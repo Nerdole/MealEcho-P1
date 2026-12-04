@@ -1,0 +1,15 @@
+S1x: 117 | coût trouvé: 117
+Q1 Spearman fidélité(Δ S1) vs flash: 0.368 ; vs borne W0: -0.035 (n=117)
+   paires t0/q25 (S1x) flash(t0)>=flash(q25): 50/50 (strictement >: 50) ; flash médian t0 342.0 q25 168.0 ; K médian t0 6.0 q25 3.0
+   paires t0/q25 (S0x, 67 paires) flash(t0)>=flash(q25): 65/67
+Q2 variation S0x->S1x (n=117) : flash médiane +204.8 % [Q1 +130.3, Q3 +334.9] ; borne W0 médiane +0.0 % [+0.0, +32.1] ; W5 médiane +0.0 %
+   valeurs absolues : flash S0x 104 -> S1x 300 ; W0 S0x 28 -> S1x 37 ; K 3 -> 4 ; O 9 -> 27
+   GRU float32 poids seuls (octets): {0: 9556, 1: 9556, 3: 9556, 4: 9556}
+Q3 contrôleurs satisfaisant fidélité+couverture (avant ressources): 29/117 ; t0: 28/50, q25: 1/67
+   zone complète vs minorant float32 : 29/117 (25%) ; graines: [0, 1, 3, 4] ; par graine {0: 7, 1: 9, 3: 6, 4: 7}
+   zone complète vs minorant int8    : 29/117 (25%) ; graines: [0, 1, 3, 4] ; par graine {0: 7, 1: 9, 3: 6, 4: 7}
+   zone complète vs minorant int4    : 29/117 (25%) ; graines: [0, 1, 3, 4] ; par graine {0: 7, 1: 9, 3: 6, 4: 7}
+   flash médian zone: 276 ; borne W0 médiane: 28 ; MACs GRU/pas: 2336
+Q5 seqmem2 n=72 : flash<=2NO+48: 48 (66.7%) ; rodata==2NO: 24 ; flash min/med/max 16/50/62 ; W0 min/med/max 10/27/27
+S0x n=134 flash min/med/max 16/106/242 ; W0 10/28/37 ; W5 25/103/117 ; RAM max 0 ; flash<=pred 10.4%
+S1x n=117 flash min/med/max 126/300/1336 ; W0 27/37/37 ; W5 97/117/117 ; RAM max 0 ; flash<=pred 0.0%

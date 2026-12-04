@@ -1,0 +1,8 @@
+numpy
+scipy
+python-sat
+unicorn
+pyelftools
+cryptography
+pyserial   # only for hw_kit/hil with a real board
+# External tools: clang, ld.lld, llvm-objdump, llvm-size (Thumb build and checks)

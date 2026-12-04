@@ -1,0 +1,8 @@
+paquets 206
+S6 deterministe: 206 / 206
+S1 authenticity VERIFIED & PASS: 206 / 206
+S2 mauvaise cle MISMATCH & FAIL: 206 / 206
+S2 non signes + cle A -> FAIL: 206 / 206
+S7 sans cle PASS: 206 / 206 | authenticity: {'NOT_CHECKED_NO_TRUSTED_KEY'}
+S3 falsifications apres signature detectees: 480 / 480 | echecs: []
+S5 permutation de signatures MISMATCH: 60 / 60

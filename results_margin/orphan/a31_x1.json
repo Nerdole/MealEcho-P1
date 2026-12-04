@@ -1,0 +1,1867 @@
+{
+ "summary": {
+  "n": 206,
+  "pass_sandbox": 206,
+  "identical": 206,
+  "median_overhead_s": 0.13726568222045898,
+  "median_sbx": 0.2703920602798462,
+  "median_nosbx": 0.12753570079803467,
+  "failures": []
+ },
+ "rows": [
+  {
+   "b": "results_margin/orphan/bundles/b0_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24716806411743164,
+   "tn": 0.12994670867919922,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26697301864624023,
+   "tn": 0.11074590682983398,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24003314971923828,
+   "tn": 0.12848258018493652,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.30051136016845703,
+   "tn": 0.10731911659240723,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_12_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27663588523864746,
+   "tn": 0.10506439208984375,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_12_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2403252124786377,
+   "tn": 0.1189723014831543,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_14_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24459624290466309,
+   "tn": 0.11093711853027344,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_14_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24248862266540527,
+   "tn": 0.11070775985717773,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_16_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24777984619140625,
+   "tn": 0.13541150093078613,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_16_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28359079360961914,
+   "tn": 0.11059808731079102,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_17_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.23693156242370605,
+   "tn": 0.11540365219116211,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_17_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27762508392333984,
+   "tn": 0.11644816398620605,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_19_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.22833991050720215,
+   "tn": 0.11230635643005371,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_19_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2749810218811035,
+   "tn": 0.12921667098999023,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_1_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.23581647872924805,
+   "tn": 0.11703824996948242,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_1_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26230597496032715,
+   "tn": 0.12479162216186523,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_20_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24354338645935059,
+   "tn": 0.13643860816955566,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_20_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.314312219619751,
+   "tn": 0.12639355659484863,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_21_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2994999885559082,
+   "tn": 0.11550736427307129,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_21_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2740211486816406,
+   "tn": 0.12540745735168457,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_22_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.29135680198669434,
+   "tn": 0.14555644989013672,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_22_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.30402588844299316,
+   "tn": 0.13397622108459473,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_23_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2780294418334961,
+   "tn": 0.12623357772827148,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_23_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2784562110900879,
+   "tn": 0.11639642715454102,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_2_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28444671630859375,
+   "tn": 0.16373038291931152,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_2_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28260064125061035,
+   "tn": 0.14877867698669434,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2862513065338135,
+   "tn": 0.11408257484436035,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2519962787628174,
+   "tn": 0.11424040794372559,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_4_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25711965560913086,
+   "tn": 0.12303018569946289,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_4_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26317811012268066,
+   "tn": 0.1433720588684082,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_5_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.29047131538391113,
+   "tn": 0.14844512939453125,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_5_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2642176151275635,
+   "tn": 0.13278722763061523,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_6_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2656714916229248,
+   "tn": 0.11619400978088379,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_6_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27599310874938965,
+   "tn": 0.14335036277770996,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.31357717514038086,
+   "tn": 0.14089298248291016,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27597975730895996,
+   "tn": 0.13074064254760742,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_8_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24139714241027832,
+   "tn": 0.11497139930725098,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b0_8_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27691221237182617,
+   "tn": 0.12100863456726074,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_0_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2569601535797119,
+   "tn": 0.12507295608520508,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_0_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2505030632019043,
+   "tn": 0.12453007698059082,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2599813938140869,
+   "tn": 0.1358497142791748,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3464813232421875,
+   "tn": 0.1394214630126953,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2474348545074463,
+   "tn": 0.11346244812011719,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3079988956451416,
+   "tn": 0.14399003982543945,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_12_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26209425926208496,
+   "tn": 0.12468862533569336,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_12_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2607457637786865,
+   "tn": 0.14058184623718262,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_14_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25883007049560547,
+   "tn": 0.12983322143554688,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_14_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24456381797790527,
+   "tn": 0.11508512496948242,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_17_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2540595531463623,
+   "tn": 0.11600708961486816,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_17_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28980422019958496,
+   "tn": 0.15080475807189941,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_19_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27631282806396484,
+   "tn": 0.113861083984375,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_19_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27074265480041504,
+   "tn": 0.1195523738861084,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_20_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27738118171691895,
+   "tn": 0.13466668128967285,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_20_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2898585796356201,
+   "tn": 0.12502694129943848,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_21_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24712324142456055,
+   "tn": 0.11267280578613281,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_21_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.29871034622192383,
+   "tn": 0.14319920539855957,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_22_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26297426223754883,
+   "tn": 0.1307373046875,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_22_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25157833099365234,
+   "tn": 0.12153482437133789,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_23_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24272632598876953,
+   "tn": 0.11054182052612305,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_23_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2414538860321045,
+   "tn": 0.10897970199584961,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_2_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25372910499572754,
+   "tn": 0.11528277397155762,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_2_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2625446319580078,
+   "tn": 0.13416218757629395,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2431318759918213,
+   "tn": 0.11458182334899902,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28910017013549805,
+   "tn": 0.1611316204071045,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_4_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27359533309936523,
+   "tn": 0.12170672416687012,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_4_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2726461887359619,
+   "tn": 0.1378035545349121,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3357536792755127,
+   "tn": 0.14387154579162598,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b1_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3064882755279541,
+   "tn": 0.12682080268859863,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_0_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25168800354003906,
+   "tn": 0.12993597984313965,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_0_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27224230766296387,
+   "tn": 0.13025856018066406,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2273402214050293,
+   "tn": 0.11549019813537598,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3002753257751465,
+   "tn": 0.12375235557556152,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2335219383239746,
+   "tn": 0.1078042984008789,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24956607818603516,
+   "tn": 0.11276531219482422,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_12_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2624392509460449,
+   "tn": 0.12881875038146973,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_12_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2856752872467041,
+   "tn": 0.12689971923828125,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_14_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2736999988555908,
+   "tn": 0.11554431915283203,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_14_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.241074800491333,
+   "tn": 0.11436343193054199,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_16_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25446176528930664,
+   "tn": 0.12436294555664062,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_16_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2424793243408203,
+   "tn": 0.12818002700805664,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_17_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.23915433883666992,
+   "tn": 0.12872791290283203,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_17_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.30229973793029785,
+   "tn": 0.1416456699371338,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_19_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.278918981552124,
+   "tn": 0.12567639350891113,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_19_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2696864604949951,
+   "tn": 0.1424088478088379,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_1_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.264742374420166,
+   "tn": 0.14015769958496094,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_1_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2844548225402832,
+   "tn": 0.13405323028564453,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_20_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27798962593078613,
+   "tn": 0.1297144889831543,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_20_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24753117561340332,
+   "tn": 0.11463665962219238,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_21_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24061822891235352,
+   "tn": 0.11072635650634766,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_21_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2393944263458252,
+   "tn": 0.11508631706237793,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_22_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25003886222839355,
+   "tn": 0.1276853084564209,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_22_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24123096466064453,
+   "tn": 0.1331033706665039,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_23_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27534914016723633,
+   "tn": 0.11045122146606445,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_23_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2512180805206299,
+   "tn": 0.11409235000610352,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_2_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28012514114379883,
+   "tn": 0.11379218101501465,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_2_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2548797130584717,
+   "tn": 0.12018251419067383,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24944853782653809,
+   "tn": 0.13707256317138672,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2524139881134033,
+   "tn": 0.11452031135559082,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_4_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24374699592590332,
+   "tn": 0.11572766304016113,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_4_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25302958488464355,
+   "tn": 0.13367748260498047,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_5_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28870534896850586,
+   "tn": 0.11518287658691406,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_5_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2454547882080078,
+   "tn": 0.11389374732971191,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_6_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2534475326538086,
+   "tn": 0.11984920501708984,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_6_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2788870334625244,
+   "tn": 0.12635064125061035,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3024301528930664,
+   "tn": 0.12872958183288574,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.29552459716796875,
+   "tn": 0.17810416221618652,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_8_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2586047649383545,
+   "tn": 0.12097978591918945,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b3_8_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2893509864807129,
+   "tn": 0.17562246322631836,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_0_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.293534517288208,
+   "tn": 0.12358665466308594,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_0_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26698970794677734,
+   "tn": 0.12508177757263184,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2746157646179199,
+   "tn": 0.13204741477966309,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2799947261810303,
+   "tn": 0.11412215232849121,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2673039436340332,
+   "tn": 0.11894607543945312,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24766063690185547,
+   "tn": 0.10715413093566895,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_12_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2570786476135254,
+   "tn": 0.12671494483947754,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_12_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.29105639457702637,
+   "tn": 0.11907482147216797,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_16_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27494144439697266,
+   "tn": 0.1275935173034668,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_16_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2650003433227539,
+   "tn": 0.1210641860961914,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_17_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26027584075927734,
+   "tn": 0.11854767799377441,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_17_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28003787994384766,
+   "tn": 0.1304035186767578,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_1_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27081990242004395,
+   "tn": 0.13490962982177734,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_1_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27567338943481445,
+   "tn": 0.12745046615600586,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_22_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3131237030029297,
+   "tn": 0.11500883102416992,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_22_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27648067474365234,
+   "tn": 0.1251065731048584,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26053595542907715,
+   "tn": 0.11489105224609375,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2512080669403076,
+   "tn": 0.1582508087158203,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_5_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.23932790756225586,
+   "tn": 0.1165471076965332,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_5_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24874091148376465,
+   "tn": 0.11161637306213379,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_6_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25318193435668945,
+   "tn": 0.12800359725952148,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_6_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.23842954635620117,
+   "tn": 0.1145927906036377,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2869720458984375,
+   "tn": 0.12819552421569824,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26615238189697266,
+   "tn": 0.13460683822631836,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_8_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25185275077819824,
+   "tn": 0.11618566513061523,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles/b4_8_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2709834575653076,
+   "tn": 0.13844013214111328,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_0_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27771472930908203,
+   "tn": 0.14168334007263184,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_0_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2581758499145508,
+   "tn": 0.12397432327270508,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3937990665435791,
+   "tn": 0.27754878997802734,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.46189141273498535,
+   "tn": 0.2917962074279785,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.6587319374084473,
+   "tn": 0.5115342140197754,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.599376916885376,
+   "tn": 0.40857648849487305,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_1_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25338125228881836,
+   "tn": 0.12917542457580566,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_1_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27004146575927734,
+   "tn": 0.11878228187561035,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_2_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26099729537963867,
+   "tn": 0.1300513744354248,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_2_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2575109004974365,
+   "tn": 0.12645316123962402,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2812366485595703,
+   "tn": 0.12403225898742676,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2664501667022705,
+   "tn": 0.12791156768798828,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_4_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24524450302124023,
+   "tn": 0.1204841136932373,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_4_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25635266304016113,
+   "tn": 0.12617778778076172,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_5_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24881553649902344,
+   "tn": 0.11424660682678223,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_5_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25307202339172363,
+   "tn": 0.15402507781982422,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_6_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28711366653442383,
+   "tn": 0.12324786186218262,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_6_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25478363037109375,
+   "tn": 0.1475660800933838,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24456501007080078,
+   "tn": 0.13257288932800293,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2558102607727051,
+   "tn": 0.12619972229003906,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_8_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3098597526550293,
+   "tn": 0.18215656280517578,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_8_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3145022392272949,
+   "tn": 0.17522478103637695,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_9_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3513216972351074,
+   "tn": 0.23595929145812988,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s0_9_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.35993194580078125,
+   "tn": 0.20993757247924805,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_0_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2810695171356201,
+   "tn": 0.12502431869506836,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_0_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2713639736175537,
+   "tn": 0.11841368675231934,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3983645439147949,
+   "tn": 0.2789919376373291,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.48047804832458496,
+   "tn": 0.3241894245147705,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.6213610172271729,
+   "tn": 0.5743110179901123,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.555260181427002,
+   "tn": 0.4234316349029541,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_1_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2619287967681885,
+   "tn": 0.1200253963470459,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_1_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2581162452697754,
+   "tn": 0.136061429977417,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_2_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.285123348236084,
+   "tn": 0.14185738563537598,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_2_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2567131519317627,
+   "tn": 0.12396788597106934,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3209054470062256,
+   "tn": 0.1295313835144043,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27088308334350586,
+   "tn": 0.12858366966247559,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_4_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24608159065246582,
+   "tn": 0.11728930473327637,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_4_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26012563705444336,
+   "tn": 0.1301896572113037,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_5_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2520134449005127,
+   "tn": 0.11943292617797852,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_5_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25229382514953613,
+   "tn": 0.11661911010742188,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_6_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.24717020988464355,
+   "tn": 0.1205906867980957,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_6_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25539684295654297,
+   "tn": 0.11895990371704102,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2530674934387207,
+   "tn": 0.12891483306884766,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2650792598724365,
+   "tn": 0.14337873458862305,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_8_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3119490146636963,
+   "tn": 0.20188641548156738,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_8_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3394944667816162,
+   "tn": 0.17983055114746094,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_9_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3649594783782959,
+   "tn": 0.23828697204589844,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s1_9_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.39467573165893555,
+   "tn": 0.2481098175048828,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_0_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3042290210723877,
+   "tn": 0.1466677188873291,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_0_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3047003746032715,
+   "tn": 0.12956905364990234,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_10_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.4340524673461914,
+   "tn": 0.27767181396484375,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_10_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3909797668457031,
+   "tn": 0.25763392448425293,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_11_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.5167758464813232,
+   "tn": 0.3728504180908203,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_11_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.8421571254730225,
+   "tn": 0.662501335144043,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_1_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2929863929748535,
+   "tn": 0.13216614723205566,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_1_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.27213430404663086,
+   "tn": 0.13347792625427246,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_2_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.25939345359802246,
+   "tn": 0.12601423263549805,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_2_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.30160045623779297,
+   "tn": 0.13433241844177246,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_3_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.291820764541626,
+   "tn": 0.15369892120361328,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_3_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.31288576126098633,
+   "tn": 0.13924407958984375,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_4_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2543516159057617,
+   "tn": 0.12747788429260254,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_4_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26222753524780273,
+   "tn": 0.11901998519897461,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_5_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.26170969009399414,
+   "tn": 0.11710166931152344,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_5_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.315809965133667,
+   "tn": 0.13365554809570312,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_6_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.2649345397949219,
+   "tn": 0.12224555015563965,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_6_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.28241610527038574,
+   "tn": 0.13435769081115723,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_7_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.31978940963745117,
+   "tn": 0.13952255249023438,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_7_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3331162929534912,
+   "tn": 0.1332845687866211,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_8_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3423917293548584,
+   "tn": 0.22317790985107422,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_8_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3742027282714844,
+   "tn": 0.18052148818969727,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_9_q25",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.34325098991394043,
+   "tn": 0.21143531799316406,
+   "diff": null
+  },
+  {
+   "b": "results_margin/orphan/bundles_seq/s2_9_t0",
+   "va": "PASS",
+   "vn": "PASS",
+   "same": true,
+   "ta": 0.3963947296142578,
+   "tn": 0.22400188446044922,
+   "diff": null
+  }
+ ]
+}

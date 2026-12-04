@@ -1,0 +1,10 @@
+paquets: 134 | S1 présents: 134
+P1 reproduction: 134 / 134
+S1 calculés: 117 non calculés (>120 s): 17
+P2 S1 ⊆ M(S1): 91 / 117  (en % 77.8)
+c0 médiane 0.210 ; c1 médiane 0.724 ; delta pts: médiane 50.0, quartiles [38.1, 50.0, 61.9]
+P3 delta >= 10 pts: 117 / 117 =100% | delta < 5 pts (médiane): False | delta<0: 0
+P4 médiane c1 0.724 (attendu 0.30-0.80)
+P5 part 'obs inconnue' parmi exclus de H: S0 médiane 1.000, S1 médiane 0.249 ; baisse (pts) médiane 73.3 ; paquets comparables 101/117
+P6 GRU succès S1 >= 90%: 0/117 paquets ; médiane 0.417
+K médiane S0 3 -> S1 4 ; |det| médiane 17 -> 47

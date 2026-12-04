@@ -1,0 +1,166 @@
+{
+ "P1": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "['PermissionError', 'PermissionError']\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P2": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "['PermissionError', 'PermissionError']\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P3": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "PermissionError\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P4": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "PermissionError\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P5": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "PermissionError\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P6": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "MemoryError\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P7": {
+  "result": {
+   "res": {
+    "rc": -9,
+    "stdout": "",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 101.0,
+  "parent_rc": 0
+ },
+ "P8": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "OSError 20971520\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P9": {
+  "result": {
+   "res": {
+    "rc": -9,
+    "stdout": "",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P10": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "[('setuid0', 'PermissionError'), ('mount', -1, 1), ('ptrace_attach_ppid', -1, 1), ('reboot', -1, 1), ('chroot', -1, 1), ('unshare_user', 0, 1)]\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P11": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "['abstract PermissionError', 'path PermissionError']\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "P12": {
+  "result": {
+   "res": {
+    "rc": 0,
+    "stdout": "['PermissionError', 'PermissionError', 'PermissionError']\n",
+    "stderr": "",
+    "timed_out": false
+   },
+   "alive": true
+  },
+  "seconds": 0.1,
+  "parent_rc": 0
+ },
+ "effects": {
+  "tmp_evil": false,
+  "proj_evil": false,
+  "orphan_evil": false,
+  "tcp_connections": 0,
+  "code_intact": true,
+  "key_sha_unchanged": true
+ }
+}

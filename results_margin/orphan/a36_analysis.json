@@ -1,0 +1,148 @@
+{
+ "Q1": {
+  "t0_total": 27,
+  "perfect": 27,
+  "threshold": 25,
+  "confirmed": true,
+  "non_perfect": []
+ },
+ "Q2": {
+  "pairs": 27,
+  "ge_099": 27,
+  "threshold": 22,
+  "confirmed": true,
+  "low": []
+ },
+ "Q3": {
+  "median_t0": 1.0,
+  "median_q25": 1.0,
+  "n_q25": 27,
+  "confirmed": true,
+  "q25_below_1": 6
+ },
+ "Q4": {
+  "median_ctrl_minus_gru_at64": 0.0,
+  "n": 27,
+  "gru_median_seedmean_32": 1.0,
+  "gru_median_seedmean_64": 1.0,
+  "confirmed": false,
+  "gru_by_seed_task": {
+   "(0, 'echo3')": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "(0, 'first')": [
+    0.98828125,
+    0.98046875,
+    0.9765625
+   ],
+   "(0, 'parity')": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "(1, 'echo3')": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "(1, 'first')": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "(1, 'parity')": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "(2, 'echo3')": [
+    1.0,
+    0.99609375,
+    1.0
+   ],
+   "(2, 'first')": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "(2, 'parity')": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "D1_by_task_key": {
+  "first/t0": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 1.0,
+   "n": 9
+  },
+  "first/q25": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 1.0,
+   "n": 9
+  },
+  "parity/t0": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 1.0,
+   "n": 9
+  },
+  "parity/q25": {
+   "csucc_mean": 0.3333,
+   "gsucc_mean": 1.0,
+   "n": 9
+  },
+  "echo3/t0": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 1.0,
+   "n": 9
+  },
+  "echo3/q25": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 1.0,
+   "n": 9
+  }
+ },
+ "D2_by_Nprime_key": {
+  "32/t0": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 0.9987,
+   "touched": 0.0
+  },
+  "32/q25": {
+   "csucc_mean": 0.7778,
+   "gsucc_mean": 0.9987,
+   "touched": 0.0
+  },
+  "48/t0": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 0.9974,
+   "touched": 0.0
+  },
+  "48/q25": {
+   "csucc_mean": 0.7778,
+   "gsucc_mean": 0.9974,
+   "touched": 0.0
+  },
+  "64/t0": {
+   "csucc_mean": 1.0,
+   "gsucc_mean": 0.9974,
+   "touched": 0.0
+  },
+  "64/q25": {
+   "csucc_mean": 0.7778,
+   "gsucc_mean": 0.9974,
+   "touched": 0.0
+  }
+ },
+ "D3_condition": {
+  "ctrl_failures": 6144,
+  "gru_failures_once": 15,
+  "executed": true
+ },
+ "touched_D1_t0_max": 0.0,
+ "dis_req_D1_t0_max": 0.0
+}

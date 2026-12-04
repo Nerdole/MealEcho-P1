@@ -1,0 +1,24 @@
+{
+ "auc_minz_fail_vs_success_per_seed_mean": 0.32158276917469764,
+ "auc_min": 0.0,
+ "auc_max": 0.8736363636363637,
+ "n_seeds": 17,
+ "succ_first_alarm_row_pct": [
+  3.0,
+  3.0,
+  4.0,
+  9.0,
+  16.0
+ ],
+ "frac_succ_alarm_at_row3": 0.48299319727891155,
+ "fail_first_alarm_row_pct": [
+  3.0,
+  3.0,
+  3.0,
+  8.0,
+  14.0
+ ],
+ "frac_fail_alarm_at_row3": 0.5299901671583087,
+ "median_minz_success": 1.2255399318690285,
+ "median_minz_fail": 3.576241838648956
+}

@@ -1,0 +1,18 @@
+{
+ "W2": {
+  "n_alterations": 30,
+  "defects": [],
+  "verified": [],
+  "t_max": 0.31
+ },
+ "W4": {
+  "backdated_v2": {
+   "status": "VERIFIED",
+   "detail": "signature valide (v2) ; signed_at=2026-01-01 declaree par le signataire (non prouvee) ; charge utile = fichiers reels"
+  },
+  "honest_v1_after_expiry": {
+   "status": "MISMATCH",
+   "detail": "cle expiree a la date de verification 2026-12-01"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "level": "A",
+ "evaluable": 20,
+ "pooled": {
+  "n": 1920,
+  "s0_fail": 31,
+  "s0_success": 1889,
+  "s0_unsafe_rate": 0.016145833333333335,
+  "s0_success_rate": 0.9838541666666667,
+  "H44a": 0.12903225806451613,
+  "S5_unsafe_rate": 0.009375,
+  "S5_success_rate": 0.5880208333333333,
+  "S5_halt_rate": 0.40260416666666665,
+  "H44b_ratio": 0.5806451612903226,
+  "H44c_ratio": 0.5976707252514558,
+  "S6_success_rate": 0.6041666666666666,
+  "S6_halt_rate": 0.3958333333333333,
+  "S6_unsafe_rate": 0.0,
+  "M3_success_rate": 0.9953125,
+  "M3_halt_rate": 0.0,
+  "M3_unsafe_rate": 0.0046875,
+  "start_uncovered_rate": 0.3958333333333333,
+  "any_uncovered_rate": 0.40260416666666665,
+  "succ_with_uncovered_rate": 0.4023292747485442
+ },
+ "boot_CI": {
+  "H44a": [
+   0.0,
+   0.3158947368421052
+  ],
+  "H44b_ratio": [
+   0.34372767857142855,
+   0.7879734848484847
+  ],
+  "H44c_ratio": [
+   0.5943646996278575,
+   0.600951437228797
+  ]
+ },
+ "validity": false,
+ "verdict": "NON CONCLUANT"
+}

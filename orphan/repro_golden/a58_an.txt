@@ -1,0 +1,16 @@
+coherence exact(eps=0)==ctl_out: 370 / 370 | fermeture k=0 == A50: 134 / 134 | certifies: 104
+H1 k=1 : perdent la fermeture 69 / 104 = 66.3% | t0: 61/67 | q25: 8/37
+H1 k=2 : perdent la fermeture 69 / 104 = 66.3% | t0: 61/67 | q25: 8/37
+monotonie k (cl0>=cl1>=cl2) : 134 / 134
+H4 N1 q=0.01 : baisse mediane 0.7 pts (Q1 0.5, Q3 1.0) ; p0 median 100.0% -> 98.5%
+H4 N1 q=0.05 : baisse mediane 3.3 pts (Q1 2.5, Q3 4.9) ; p0 median 100.0% -> 93.3%
+H4 N1 q=0.2 : baisse mediane 13.3 pts (Q1 10.0, Q3 19.0) ; p0 median 100.0% -> 78.1%
+   N1 0.05 t0 : baisse mediane 4.8 pts (n=67)
+   N1 0.05 q25 : baisse mediane 2.5 pts (n=37)
+H4 N2 q=0.01 : baisse mediane 2.9 pts (Q1 1.5, Q3 4.9) ; p0 median 100.0% -> 94.8%
+H4 N2 q=0.05 : baisse mediane 13.4 pts (Q1 6.8, Q3 21.6) ; p0 median 100.0% -> 78.2%
+H4 N2 q=0.2 : baisse mediane 38.2 pts (Q1 19.6, Q3 52.2) ; p0 median 100.0% -> 46.2%
+   N2 0.05 t0 : baisse mediane 17.0 pts (n=67)
+   N2 0.05 q25 : baisse mediane 2.5 pts (n=37)
+H2 cellules 192 accord 192 / 192 = 100.0% | desaccords: []
+H3 : NON EVALUABLE (poids GRU absents)

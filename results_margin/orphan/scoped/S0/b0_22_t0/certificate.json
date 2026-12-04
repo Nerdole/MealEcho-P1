@@ -1,0 +1,93 @@
+{
+ "claims": {
+  "K": 6,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 1.0,
+  "succ_model": 1.0,
+  "theta": 0.0,
+  "thumb_max_instr": 18,
+  "thumb_rodata": 156,
+  "thumb_text": 60,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 523
+ },
+ "files": {
+  "controller.c": "64b64f6278c1417f2fddefe4c54c4672a872c7808b427c5e8f78dbe30bf03a8d",
+  "controller.json": "888b344d810b39b1f53ed47c5699709cd6f9f0d2aa793f3c20c7644dcb0f4dfe",
+  "edges.json": "a9a9381426710bed053e5e07e37afcf8a4cbf56fd236310a0534f64531bc0003"
+ },
+ "name": "b0_22_t0",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "df230645d1b6d6b823a0894578f450b321e399c88e7911bba1b96f95622b368e"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "CERTIFIED_REACHABLE_COMPLETE",
+  "domain": {
+   "hash": "8749ed5df2945f890b98dcb43ca5263f1a74d3100ebf9330a90b500925e59eb6",
+   "kind": "explicit",
+   "n_starts": 4,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 43,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": false
+ }
+}

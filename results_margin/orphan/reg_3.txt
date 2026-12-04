@@ -1,0 +1,22 @@
+theta25 0.25640386535464527 ref 0.25640386535464527
+3 0 ok
+3 1 ok
+3 2 ok
+3 3 ok
+3 4 ok
+3 5 ok
+3 6 ok
+3 7 ok
+3 8 ok
+3 10 ok
+3 11 ok
+3 12 ok
+3 14 ok
+3 16 ok
+3 17 ok
+3 19 ok
+3 20 ok
+3 21 ok
+3 22 ok
+3 23 ok
+done 3 cells 20 mismatches 0

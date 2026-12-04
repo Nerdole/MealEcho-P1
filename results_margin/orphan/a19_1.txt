@@ -1,0 +1,7 @@
+1 1 True EXACT 10 None
+1 5 True CENSORED None 11
+1 6 True EXACT 9 None
+1 8 True EXACT 9 None
+1 13 True EXACT 9 None
+1 16 True EXACT 9 None
+done 1

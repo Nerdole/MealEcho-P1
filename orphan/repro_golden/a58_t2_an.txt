@@ -1,0 +1,21 @@
+executions: 2010 | bundles: 134
+classe | applicables | detectes(complet) | detectes(gele seul) | portee_verifiee affichee
+D0   | 134 (NA 0) |   0 |   0 | 134
+D0b  | 134 (NA 0) |   0 |   0 | 134
+D1   | 134 (NA 0) | 134 |   0 |   0
+D2   | 134 (NA 0) | 134 |   0 |   0
+D3   | 134 (NA 0) | 134 |   0 |   0
+D4   | 134 (NA 0) | 134 |   0 |   0
+D5   | 134 (NA 0) | 134 |   0 |   0
+D6   | 112 (NA 22) | 112 |   0 |   0
+D7   | 134 (NA 0) | 134 |   0 |   0
+D8   | 134 (NA 0) | 134 |   0 |   0
+D9   | 134 (NA 0) | 134 |   0 |   0
+D10  | 134 (NA 0) | 134 |   0 |   0
+D11  | 134 (NA 0) | 134 |   0 |   0
+D12  | 134 (NA 0) | 134 |   0 |   0
+D13  | 134 (NA 0) | 134 | 134 |   0
+P1 : detection D1-D13 : 1720 / 1720 | non detectes: []
+P2 : gele seul sur D1-D12 : 0 / 1586 | D13 gele seul : 134 / 134
+P3 : faux positifs controles : 0 / 268
+P4 : controles avec portee etablie + libelle perturbation NON nominale : 268 / 268 | sorties falsifiees affichant 'Portee verifiee' : 0

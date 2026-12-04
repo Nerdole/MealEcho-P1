@@ -1,0 +1,25 @@
+{'seed': 2, 'idx': 0, 'key': 't0', 'task': 'first', 'N': 8, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 0, 'key': 'q25', 'task': 'first', 'N': 8, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 1, 'key': 't0', 'task': 'first', 'N': 12, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 1, 'key': 'q25', 'task': 'first', 'N': 12, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 2, 'key': 't0', 'task': 'first', 'N': 16, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 2, 'key': 'q25', 'task': 'first', 'N': 16, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 3, 'key': 't0', 'task': 'first', 'N': 24, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 3, 'key': 'q25', 'task': 'first', 'N': 24, 'status': 'EXACT', 'K': 3, 'K_stored': 3, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 62, 'max_instr': 14, 'n_states': 3}
+{'seed': 2, 'idx': 4, 'key': 't0', 'task': 'parity', 'N': 8, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 4, 'key': 'q25', 'task': 'parity', 'N': 8, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 5, 'key': 't0', 'task': 'parity', 'N': 12, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 5, 'key': 'q25', 'task': 'parity', 'N': 12, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 6, 'key': 't0', 'task': 'parity', 'N': 16, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 6, 'key': 'q25', 'task': 'parity', 'N': 16, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 7, 'key': 't0', 'task': 'parity', 'N': 24, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 7, 'key': 'q25', 'task': 'parity', 'N': 24, 'status': 'EXACT', 'K': 2, 'K_stored': 2, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 38, 'max_instr': 10, 'n_states': 2}
+{'seed': 2, 'idx': 8, 'key': 't0', 'task': 'echo3', 'N': 8, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 8, 'key': 'q25', 'task': 'echo3', 'N': 8, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 9, 'key': 't0', 'task': 'echo3', 'N': 12, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 9, 'key': 'q25', 'task': 'echo3', 'N': 12, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 10, 'key': 't0', 'task': 'echo3', 'N': 16, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 10, 'key': 'q25', 'task': 'echo3', 'N': 16, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 11, 'key': 't0', 'task': 'echo3', 'N': 24, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+{'seed': 2, 'idx': 11, 'key': 'q25', 'task': 'echo3', 'N': 24, 'status': 'EXACT', 'K': 8, 'K_stored': 8, 'succ_model': 1.0, 'succ_cert': 1.0, 'touch': 0.0, 'flash': 82, 'max_instr': 14, 'n_states': 8}
+done 2 24

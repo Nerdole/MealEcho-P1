@@ -1,0 +1,20 @@
+0 1 A21 True A22 True
+0 2 A21 True A22 True
+0 3 A21 True A22 True
+0 4 A21 True A22 True
+0 5 A21 True A22 True
+0 6 A21 True A22 True
+0 7 A21 True A22 True
+0 8 A21 True A22 True
+0 10 A21 True A22 True
+0 11 A21 True A22 True
+0 12 A21 True A22 True
+0 14 A21 True A22 True
+0 16 A21 True A22 True
+0 17 A21 True A22 True
+0 19 A21 True A22 True
+0 20 A21 True A22 True
+0 21 A21 True A22 True
+0 22 A21 True A22 True
+0 23 A21 True A22 True
+done 0

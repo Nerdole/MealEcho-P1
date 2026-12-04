@@ -1,0 +1,8 @@
+4 2 True CENSORED None 11
+4 4 True CENSORED None 11
+4 14 True CENSORED None 11
+4 19 True CENSORED None 11
+4 20 True CENSORED None 11
+4 21 True CENSORED None 11
+4 23 True CENSORED None 11
+done 4

@@ -1,0 +1,4 @@
+T1 accords: 246 / 246 | par backend: {'relay6': (134, 134), 'seqmem2': (72, 72), 'taxi': (40, 40)}
+T1 divergences: []
+T1 statut revendique != exhaustif: 0
+T4 violations: 0 sur 514 paquets-niveaux x 20 sous-ensembles

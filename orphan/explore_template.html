@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mealecho Explorer</title>
+<style>
+:root{--bg:#f7f6f2;--panel:#fff;--fg:#1d2024;--mute:#5d646d;--line:#d9d6cc;--accent:#2f5fb3;--s0:#3b6fd6;--s1:#d9822b;--s2:#2a9d8f;--bad:#b3392f;--ok:#2b7a4b;--edge:#b9b5a8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--panel:#1d2024;--fg:#e9e7e0;--mute:#9aa1aa;--line:#33373d;--accent:#7aa2ec;--s0:#6f9bf0;--s1:#f0a45a;--s2:#4fc0b0;--bad:#ee7b70;--ok:#6cc58c;--edge:#4a4e55;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15171a;--panel:#1d2024;--fg:#e9e7e0;--mute:#9aa1aa;--line:#33373d;--accent:#7aa2ec;--s0:#6f9bf0;--s1:#f0a45a;--s2:#4fc0b0;--bad:#ee7b70;--ok:#6cc58c;--edge:#4a4e55;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding-block:20px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}h1{font-size:22px;margin:0 0 2px}h2{font-size:16px;margin:0 0 6px}p{margin:6px 0}.mute{color:var(--mute)}.sm{font-size:13px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0;border-bottom:1px solid var(--line)}nav button{background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);font:inherit;font-weight:600;padding:8px 12px;cursor:pointer}nav button[aria-selected=true]{color:var(--fg);border-color:var(--accent)}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 14px;min-width:0}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--mute);vertical-align:middle;margin-left:6px}
+.b-obs{color:var(--ok);border-color:var(--ok)}.b-der{color:var(--accent);border-color:var(--accent)}.b-exp{color:var(--s1);border-color:var(--s1)}.b-nv{color:var(--bad);border-color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+table{border-collapse:collapse;font-size:13px;width:100%}th,td{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto;max-width:100%}code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+.verd{font-weight:700}.PASS,.EQUIVALENT,.VERIFIED{color:var(--ok)}.FAIL,.DIFFERENT,.MISMATCH{color:var(--bad)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}.seg button{background:var(--panel);color:var(--fg);border:0;padding:4px 12px;font:inherit;cursor:pointer}.seg button[aria-pressed=true]{background:var(--accent);color:#fff}
+svg text{fill:var(--fg);font-family:inherit}.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.lim li{margin:2px 0}
+</style></head><body><div class="wrap">
+<h1>Mealecho Explorer</h1>
+<p class="mute sm" id="sub"></p>
+<p class="sm"><span class="badge b-obs">Observed</span> lu dans un fichier du paquet ou d'un résultat &nbsp;<span class="badge b-der">Derived</span> calculé à la génération de cette page &nbsp;<span class="badge b-exp">Experimental</span> construction à tester &nbsp;<span class="badge b-nv">Not validated</span> nom sans définition validée</p>
+<nav role="tablist"><button role="tab" data-t="behavior" aria-selected="true">Behavior</button><button role="tab" data-t="scope" aria-selected="false">Scope</button><button role="tab" data-t="qual" aria-selected="false">Qualification</button><button role="tab" data-t="trade" aria-selected="false">Trade-offs</button></nav>
+
+<section class="tab on" id="behavior">
+ <div class="card"><h2>Nom comportemental<span class="badge b-der">Derived</span></h2><p class="sm mute">Hachage de la forme canonique : automate minimal, atteignable, états renumérotés par parcours, observations alignées par valeur.</p><div class="scroll"><table id="fp"></table></div></div>
+ <div class="card"><h2>Diff de deux paquets<span class="badge b-der">Derived</span></h2><p class="sm mute">Tables brutes à gauche : elles diffèrent d'un paquet à l'autre. Le diff compare les automates, pas les fichiers.</p><div class="grid" id="raw"></div><div id="diffs"></div></div>
+ <div class="card"><h2>Graphe caché coloré par état<span class="badge b-obs">Observed</span></h2><p class="sm mute">Chaque point est un état caché du réseau atteint depuis les départs ; abscisse : profondeur depuis l'état initial. La couleur est l'état de l'automate qui le résume. <span class="seg" id="hsel"></span></p><div id="hleg" class="sm"></div><div class="scroll"><svg id="hg" role="img" aria-label="Graphe caché coloré par état"></svg></div></div>
+ <div class="card"><h2>Automate minimal<span class="badge b-der">Derived</span></h2><div class="scroll"><svg id="q" role="img" aria-label="Automate minimal"></svg></div></div>
+</section>
+
+<section class="tab" id="scope">
+ <div class="card"><h2>Cases (état × observation) contraintes par le paquet<span class="badge b-obs">Observed</span></h2><div class="scroll"><table id="cells"></table></div><p class="sm mute">Une case non contrainte n'a jamais été exigée du réseau ; le paquet y met une valeur par défaut.</p></div>
+ <div class="card"><h2>Domaine certifiable par instance (A51)<span class="badge b-obs">Observed</span></h2><p class="sm mute">Chaque point est une instance ; θ = 0. Un domaine certifiable n'est pas une garantie hors perturbations testées.</p><div class="scroll"><svg id="cov" role="img" aria-label="Domaine certifiable par instance"></svg></div><p class="sm" id="covtxt"></p></div>
+ <div class="card"><h2>Pourquoi un départ est exclu<span class="badge b-obs">Observed</span></h2><div class="scroll"><svg id="cause" role="img" aria-label="Causes d'exclusion"></svg></div><p class="sm" id="causetxt"></p></div>
+</section>
+
+<section class="tab" id="qual">
+ <div class="card"><h2>Verdict de <code>verify</code><span class="badge b-der">Derived</span></h2><p class="sm mute" id="vnote"></p><div class="scroll"><table id="vtab"></table></div></div>
+ <div class="card"><h2>Certificat<span class="badge b-obs">Observed</span></h2><div class="scroll"><table id="cert"></table></div></div>
+ <div class="card"><h2>A46 : que détecte <code>verify</code> en plus de la signature ?<span class="badge b-obs">Observed</span></h2><p class="sm mute" id="a46note"></p><div class="scroll"><svg id="a46" role="img" aria-label="Détection par type de faute"></svg></div></div>
+</section>
+
+<section class="tab" id="trade">
+ <div class="card"><h2>Couverture à θ = 0 contre θ = quantile 25<span class="badge b-exp">Experimental</span></h2><p class="sm mute">Une instance par point. Au-dessus de la diagonale, relâcher le seuil augmente le domaine certifiable.</p><div class="scroll"><svg id="sc" role="img" aria-label="Couverture selon le seuil"></svg></div><p class="sm" id="sctxt"></p></div>
+ <div class="card"><p class="sm"><b>Fidélité × couverture</b><span class="badge b-nv">Not validated</span> : A51 ne contient que la couverture. L'axe de fidélité par seuil n'est pas dans ces données, et A56 n'a trouvé aucun seuil robuste. Cet onglet ne recommande aucun θ.</p></div>
+</section>
+
+<div class="card"><h2>Limites</h2><ul class="lim sm"><li>Les onglets ne portent pas sur le même domaine : Behavior sur la tâche <code>first</code> (suites de 24 bits, six graines d'une architecture) ; Scope et Trade-offs sur les données A51 (<code>relay6</code>) ; Qualification sur A46 (Taxi, fautes simulées) pour le graphique, et sur les paquets Behavior pour le verdict.</li><li>La tâche <code>first</code> est définie par un automate de 3 états : l'équivalence entre graines y est le résultat attendu.</li><li>Le producteur et le vérifieur sont le même code : la vérification n'est pas indépendante.</li><li><code>fidelity_to_policy</code> n'est pas vérifiable depuis le paquet ; <code>generalization</code> : NOT_TESTED.</li><li>Les fautes de A46 sont simulées par les auteurs.</li><li>Aucune mesure sur carte.</li></ul></div>
+</div>
+<script>
+var D=__DATA__;
+var $=function(i){return document.getElementById(i)},NS="http://www.w3.org/2000/svg",COL=["var(--s0)","var(--s1)","var(--s2)","#8a6fd6","#c2557a"];
+function el(t,a,p,x){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(x!==undefined)e.textContent=x;if(p)p.appendChild(e);return e}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+function os(o){return "("+o.join(",")+")"}
+$("sub").textContent="Page statique générée le "+D.A.verify.at+" à partir des paquets "+D.A.name+" et "+D.B.name+(D.altered?" (et une copie altérée pour la démonstration)":"")+". Aucun serveur, aucune mesure faite dans le navigateur.";
+document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected",x===b)});document.querySelectorAll("section.tab").forEach(function(s){s.classList.toggle("on",s.id===b.dataset.t)})}});
+/* fingerprint */
+(function(){var rows=[D.A,D.B].concat(D.altered?[D.altered]:[]),h="<tr><th>Paquet</th><th>Empreinte</th><th>États minimaux</th><th>Nœuds cachés</th><th>Compression</th></tr>";
+rows.forEach(function(b){h+="<tr><td>"+esc(b.name)+"</td><td class=mono>"+b.fingerprint.slice(0,16)+"…</td><td>"+b.minimal+"</td><td>"+b.hidden.n_hidden+"</td><td>"+Math.round(b.hidden.n_hidden/b.minimal)+" : 1</td></tr>"});$("fp").innerHTML=h})();
+/* raw tables + diffs */
+function rawT(b){var h="<h2 class=sm>"+esc(b.name)+"</h2><table><tr><th>état</th>";b.obs.forEach(function(o){h+="<th>obs "+os(o)+"<br>cmd → suivant</th>"});h+="</tr>";for(var s=0;s<b.K;s++){h+="<tr><td>"+s+"</td>";b.obs.forEach(function(o,j){h+="<td class=mono>"+b.cmd[s][j]+" → "+b.nxt[s][j]+"</td>"});h+="</tr>"}return"<div class=scroll>"+h+"</table></div>"}
+function dtxt(t,d){var h="<p><b>"+t+" :</b> <span class='verd "+d.verdict+"'>"+d.verdict+"</span> ";if(d.verdict=="EQUIVALENT")h+="— même forme canonique ; produit exploré : "+d.product_states_explored+" paires d'états.";if(d.verdict=="DIFFERENT")h+="— plus courte séquence qui les sépare : <code>"+d.shortest_distinguishing_input.map(os).join(" puis ")+"</code> ; commandes "+d.command_a+" et "+d.command_b+".";if(d.verdict=="INCOMPATIBLE_ALPHABETS")h+="— les observations ne sont pas les mêmes.";return h+"</p>"}
+$("raw").innerHTML=rawT(D.A)+rawT(D.B)+(D.altered?rawT(D.altered):"");
+$("diffs").innerHTML=dtxt(D.A.name+" contre "+D.B.name,D.diff_AB)+(D.diff_A_alt?dtxt(D.A.name+" contre la copie altérée",D.diff_A_alt):"");
+/* hidden graph */
+function drawH(b){var g=b.hidden,svg=$("hg"),dx=22,dy=5,W=(g.depth+1)*dx+30,H=g.width*dy+30;svg.innerHTML="";svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",Math.max(W,600));svg.setAttribute("height",H);
+function P(i){return[15+g.nodes[i][0]*dx,15+g.nodes[i][1]*dy]}
+g.edges.forEach(function(e){var a=P(e[0]),c=P(e[1]);el("line",{x1:a[0],y1:a[1],x2:c[0],y2:c[1],stroke:"var(--edge)","stroke-width":.6},svg)});
+g.nodes.forEach(function(n,i){var p=P(i);el("circle",{cx:p[0],cy:p[1],r:2.4,fill:COL[n[2]%5]},svg)});
+var c=b.assign_counts,l="";Object.keys(c).sort().forEach(function(k){l+="<span style='margin-right:14px'><span class=sw style='background:"+COL[k%5]+"'></span>état "+k+" : "+c[k]+" nœuds</span>"});$("hleg").innerHTML=l+"· "+g.edges.length+" arêtes, profondeur "+g.depth+"."}
+(function(){var s=$("hsel"),bs=[D.A,D.B];bs.forEach(function(b,i){var x=document.createElement("button");x.textContent=b.name;x.setAttribute("aria-pressed",i==0);x.onclick=function(){s.querySelectorAll("button").forEach(function(y){y.setAttribute("aria-pressed",y===x)});drawH(b)};s.appendChild(x)});drawH(D.A)})();
+/* quotient */
+(function(){var c=D.A.canonical,n=c.n_states,svg=$("q"),W=700,H=300,R=70;svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);
+el("defs",{},svg).innerHTML="<marker id=ah viewBox='0 0 10 10' refX=9 refY=5 markerWidth=7 markerHeight=7 orient=auto-start-reverse><path d='M0 0L10 5L0 10z' fill='var(--mute)'/></marker>";
+var pos=[];for(var i=0;i<n;i++){var a=-Math.PI/2+i*2*Math.PI/n;pos.push([W/2+R*1.5*Math.cos(a),H/2+R*0.95*Math.sin(a)+6])}
+var m={};c.table.forEach(function(r){r.nxt.forEach(function(t,j){var k=r.state+">"+t;(m[k]=m[k]||[]).push(os(c.obs[j])+" / c"+r.cmd[j])})});
+Object.keys(m).forEach(function(k){var p=k.split(">"),a=+p[0],b=+p[1],A=pos[a],B=pos[b],t=m[k].join("  ");
+if(a==b){var up=A[1]<H/2;el("path",{d:"M"+(A[0]-9)+" "+(A[1]+(up?-17:17))+"C"+(A[0]-28)+" "+(A[1]+(up?-55:55))+" "+(A[0]+28)+" "+(A[1]+(up?-55:55))+" "+(A[0]+9)+" "+(A[1]+(up?-17:17)),fill:"none",stroke:"var(--mute)","marker-end":"url(#ah)"},svg);el("text",{x:A[0],y:A[1]+(up?-60:70),"text-anchor":"middle","font-size":10},svg,t.replace("  "," ; "))}
+else{var dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,off=a<b?7:-7;el("line",{x1:A[0]+ux*19-uy*off,y1:A[1]+uy*19+ux*off,x2:B[0]-ux*21-uy*off,y2:B[1]-uy*21+ux*off,stroke:"var(--mute)","marker-end":"url(#ah)"},svg);var mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2,nx=-uy,ny=ux;if(nx*(mx-W/2)+ny*(my-H/2)<0){nx=-nx;ny=-ny}el("text",{x:mx+nx*26,y:my+ny*14,"text-anchor":"middle","font-size":10},svg,t.replace("  "," ; "))}});
+pos.forEach(function(p,i){el("circle",{cx:p[0],cy:p[1],r:17,fill:"var(--panel)",stroke:COL[i%5],"stroke-width":2.5},svg);el("text",{x:p[0],y:p[1]+5,"text-anchor":"middle","font-size":14},svg,i)});
+el("text",{x:8,y:H-6,"font-size":11},svg,"état initial : 0 ; arêtes : observation / commande. Numérotation canonique, distincte de celle du graphe caché.")})();
+/* scope */
+(function(){var h="<tr><th>Paquet</th><th>Cases contraintes</th><th>Cases totales</th></tr>";[D.A,D.B].forEach(function(b){h+="<tr><td>"+esc(b.name)+"</td><td>"+b.determined+"</td><td>"+b.cells+"</td></tr>"});$("cells").innerHTML=h;
+var c=D.a51.cov_t0,svg=$("cov"),W=640,H=150;svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);
+function X(v){return 30+v/0.4*(W-60)}el("line",{x1:30,y1:110,x2:W-30,y2:110,stroke:"var(--mute)"},svg);[0,.1,.2,.3,.4].forEach(function(t){el("line",{x1:X(t),y1:110,x2:X(t),y2:115,stroke:"var(--mute)"},svg);el("text",{x:X(t),y:132,"text-anchor":"middle","font-size":11},svg,Math.round(t*100)+" %")});
+var cnt={};c.forEach(function(v){var k=Math.round(v*80);cnt[k]=(cnt[k]||0)+1;el("circle",{cx:X(v),cy:104-(cnt[k]-1)*5.4,r:2.8,fill:"var(--s0)",opacity:.85},svg)});
+var s=c.slice().sort(function(a,b){return a-b}),med=s[Math.floor(s.length/2)];el("line",{x1:X(med),y1:8,x2:X(med),y2:110,stroke:"var(--s1)","stroke-dasharray":"4 3"},svg);el("text",{x:X(med)+4,y:16,"font-size":11},svg,"médiane "+(med*100).toFixed(1)+" %");
+$("covtxt").textContent=c.length+" instances ; de "+(s[0]*100).toFixed(1)+" % à "+(s[s.length-1]*100).toFixed(1)+" %. Le reste du domaine est exclu ; les causes sont ci-dessous."})();
+(function(){var c=D.a51.cause,t=c.unk+c.und+c.both,svg=$("cause"),W=640,H=64;svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);var x=20,items=[["unk","observation inconnue","var(--s0)"],["und","case non contrainte","var(--s1)"],["both","les deux","var(--s2)"]];
+items.forEach(function(it){var w=c[it[0]]/t*(W-40);el("rect",{x:x,y:12,width:Math.max(w,1.5),height:22,fill:it[2]},svg);x+=w});var lx=20;items.forEach(function(it){el("rect",{x:lx,y:44,width:10,height:10,fill:it[2]},svg);el("text",{x:lx+14,y:53,"font-size":11},svg,it[1]+" : "+c[it[0]]+" ("+(c[it[0]]/t*100).toFixed(1)+" %)");lx+=210});
+$("causetxt").textContent="Sur "+t+" départs exclus (tous paquets et seuils de A51), "+(c.unk/t*100).toFixed(1)+" % le sont parce que l'observation n'a jamais été vue : l'ajout de départs observés est le levier."})();
+/* qualification */
+(function(){var vs=[D.A,D.B].concat(D.altered?[D.altered]:[]),keys=Object.keys(D.A.verify.claims);
+$("vnote").textContent="Calculé à la génération ("+D.A.verify.at+") par « "+D.A.verify.command+" » ; cette page ne vérifie rien elle-même.";
+var h="<tr><th>Contrôle</th>"+vs.map(function(b){return"<th>"+esc(b.name)+"</th>"}).join("")+"</tr><tr><td><b>Verdict</b></td>"+vs.map(function(b){return"<td class='verd "+b.verify.verdict+"'>"+b.verify.verdict+"</td>"}).join("")+"</tr>";
+keys.forEach(function(k){h+="<tr><td>"+k+"</td>"+vs.map(function(b){var s=b.verify.claims[k];return"<td class='"+s+"'>"+s+"</td>"}).join("")+"</tr>"});$("vtab").innerHTML=h;
+var cl=D.A.claims,ck=["K","closure_status","succ_cert","theta","generalization","thumb_text","thumb_rodata","thumb_max_instr"],t="<tr><th>Champ</th><th>Valeur ("+esc(D.A.name)+")</th></tr>";ck.forEach(function(k){t+="<tr><td>"+k+"</td><td>"+esc(JSON.stringify(cl[k]))+"</td></tr>"});$("cert").innerHTML=t;
+var a=D.a46,svg=$("a46"),W=680,rh=64,H=a.rows.length*rh+40,L=210;svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);
+$("a46note").textContent="Détections sur "+a.n+" fautes simulées par type. verify (B2) contre signature + intégrité seules (B1) et comparaison exhaustive au réseau (B0e). Source : "+a.source+". Ligne F4 : 35/40 ; les 5 manquées ne changent ni le succès ni la fermeture.";
+[["B2 verify","var(--accent)"],["B1 signature + intégrité","var(--s1)"],["B0e comparaison au réseau","var(--s2)"]].forEach(function(s,i){el("rect",{x:L+i*150,y:6,width:10,height:10,fill:s[1]},svg);el("text",{x:L+i*150+14,y:15,"font-size":11},svg,s[0])});
+a.rows.forEach(function(r,i){var y=32+i*rh;el("text",{x:8,y:y+30,"font-size":12},svg,r[0]);[1,2,3].forEach(function(j,q){var w=r[j]/a.n*(W-L-60);el("rect",{x:L,y:y+q*17,width:Math.max(w,1),height:13,fill:["var(--accent)","var(--s1)","var(--s2)"][q]},svg);el("text",{x:L+w+5,y:y+q*17+11,"font-size":11},svg,r[j]+"/"+a.n)})})})();
+/* trade-offs */
+(function(){var p=D.a51.points,svg=$("sc"),W=440,H=400,m=56;svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);function X(v){return m+v/0.4*(W-m-14)}function Y(v){return H-m-v/0.4*(H-m-14)}
+el("line",{x1:m,y1:H-m,x2:W-14,y2:H-m,stroke:"var(--mute)"},svg);el("line",{x1:m,y1:H-m,x2:m,y2:14,stroke:"var(--mute)"},svg);el("line",{x1:X(0),y1:Y(0),x2:X(.4),y2:Y(.4),stroke:"var(--line)","stroke-dasharray":"4 3"},svg);
+[0,.1,.2,.3,.4].forEach(function(t){el("text",{x:X(t),y:H-m+16,"text-anchor":"middle","font-size":11},svg,Math.round(t*100)+" %");el("text",{x:m-6,y:Y(t)+4,"text-anchor":"end","font-size":11},svg,Math.round(t*100)+" %")});
+el("text",{x:(W+m)/2,y:H-8,"text-anchor":"middle","font-size":12},svg,"couverture à θ = 0");el("text",{x:14,y:H/2,"font-size":12,transform:"rotate(-90 14 "+H/2+")","text-anchor":"middle"},svg,"couverture à θ = q25");
+var up=0,dn=0,eq=0;p.forEach(function(q){if(q[1]>q[0]+1e-9)up++;else if(q[1]<q[0]-1e-9)dn++;else eq++;el("circle",{cx:X(q[0]),cy:Y(q[1]),r:3.2,fill:"var(--s0)",opacity:.7},svg)});
+$("sctxt").textContent=p.length+" instances : "+up+" gagnent en couverture avec q25, "+eq+" ne changent pas, "+dn+" en perdent."})();
+</script></body></html>

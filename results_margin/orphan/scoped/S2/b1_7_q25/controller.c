@@ -1,0 +1,24 @@
+/* Genere par orphan.compilation.c -- ne pas editer. Automate de Mealy : 3 etats x 14 observations. */
+#include <stdint.h>
+#define B1_7_Q25_N_STATES 3
+#define B1_7_Q25_N_OBS 14
+#define B1_7_Q25_INITIAL 0
+static const uint8_t b1_7_q25_CMD[3][14] = {
+    {3, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 3, 0},
+    {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
+    {0, 0, 0, 0, 0, 0, 3, 0, 3, 3, 1, 3, 0, 2}
+};
+static const uint8_t b1_7_q25_NEXT[3][14] = {
+    {1, 0, 0, 1, 0, 1, 1, 1, 1, 0, 2, 1, 0, 1},
+    {0, 1, 1, 2, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0},
+    {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+};
+/* obs hors table : commande 0, etat inchange. */
+unsigned b1_7_q25_initial(void) { return 0u; }
+unsigned b1_7_q25_step(unsigned *state, unsigned obs) {
+    unsigned c;
+    if (obs >= 14u) return 0u;
+    c = b1_7_q25_CMD[*state][obs];
+    *state = b1_7_q25_NEXT[*state][obs];
+    return c;
+}

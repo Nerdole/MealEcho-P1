@@ -1,0 +1,45 @@
+{
+ "main": {
+  "inn": [
+   1000,
+   1000
+  ],
+  "out": [
+   1000,
+   1000
+  ]
+ },
+ "extra": {
+  "inn": [
+   120,
+   120
+  ],
+  "out": [
+   1000,
+   1000
+  ]
+ },
+ "cli": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "errors": []
+}

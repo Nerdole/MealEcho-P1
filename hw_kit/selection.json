@@ -1,0 +1,200 @@
+{
+ "rule": "206 bundles gel\u00e9s tri\u00e9s par (borne W=0, nom) ; indices round(i*(n-1)/9), i=0..9 ; + taxi_B_200 + taxi_A_300",
+ "n_candidates": 206,
+ "reps": 64,
+ "configs": [
+  {
+   "name": "W0_ART_off",
+   "latency": 0,
+   "art": 0,
+   "primary": true
+  },
+  {
+   "name": "W5_ART_off",
+   "latency": 5,
+   "art": 0,
+   "primary": true
+  },
+  {
+   "name": "W0_ART_on",
+   "latency": 0,
+   "art": 1,
+   "primary": false
+  },
+  {
+   "name": "W5_ART_on",
+   "latency": 5,
+   "art": 1,
+   "primary": false
+  }
+ ],
+ "controllers": [
+  {
+   "name": "b0_1_q25",
+   "bundle": "results_margin/orphan/bundles/b0_1_q25",
+   "n_states": 1,
+   "n_obs": 10,
+   "n_inputs_per_state": 13,
+   "model_w0_standalone": 10,
+   "bound": {
+    "W0": 10,
+    "W5": 25
+   }
+  },
+  {
+   "name": "s2_6_t0",
+   "bundle": "results_margin/orphan/bundles_seq/s2_6_t0",
+   "n_states": 2,
+   "n_obs": 2,
+   "n_inputs_per_state": 5,
+   "model_w0_standalone": 20,
+   "bound": {
+    "W0": 20,
+    "W5": 70
+   }
+  },
+  {
+   "name": "s0_2_q25",
+   "bundle": "results_margin/orphan/bundles_seq/s0_2_q25",
+   "n_states": 3,
+   "n_obs": 2,
+   "n_inputs_per_state": 5,
+   "model_w0_standalone": 27,
+   "bound": {
+    "W0": 27,
+    "W5": 97
+   }
+  },
+  {
+   "name": "s1_6_q25",
+   "bundle": "results_margin/orphan/bundles_seq/s1_6_q25",
+   "n_states": 2,
+   "n_obs": 2,
+   "n_inputs_per_state": 5,
+   "model_w0_standalone": 27,
+   "bound": {
+    "W0": 27,
+    "W5": 97
+   }
+  },
+  {
+   "name": "b0_10_t0",
+   "bundle": "results_margin/orphan/bundles/b0_10_t0",
+   "n_states": 2,
+   "n_obs": 9,
+   "n_inputs_per_state": 12,
+   "model_w0_standalone": 28,
+   "bound": {
+    "W0": 28,
+    "W5": 98
+   }
+  },
+  {
+   "name": "b1_19_q25",
+   "bundle": "results_margin/orphan/bundles/b1_19_q25",
+   "n_states": 3,
+   "n_obs": 6,
+   "n_inputs_per_state": 9,
+   "model_w0_standalone": 28,
+   "bound": {
+    "W0": 28,
+    "W5": 103
+   }
+  },
+  {
+   "name": "b3_20_t0",
+   "bundle": "results_margin/orphan/bundles/b3_20_t0",
+   "n_states": 4,
+   "n_obs": 6,
+   "n_inputs_per_state": 9,
+   "model_w0_standalone": 28,
+   "bound": {
+    "W0": 28,
+    "W5": 103
+   }
+  },
+  {
+   "name": "b4_12_t0",
+   "bundle": "results_margin/orphan/bundles/b4_12_t0",
+   "n_states": 3,
+   "n_obs": 7,
+   "n_inputs_per_state": 10,
+   "model_w0_standalone": 28,
+   "bound": {
+    "W0": 28,
+    "W5": 98
+   }
+  },
+  {
+   "name": "b1_3_q25",
+   "bundle": "results_margin/orphan/bundles/b1_3_q25",
+   "n_states": 2,
+   "n_obs": 11,
+   "n_inputs_per_state": 14,
+   "model_w0_standalone": 37,
+   "bound": {
+    "W0": 37,
+    "W5": 117
+   }
+  },
+  {
+   "name": "b4_8_t0",
+   "bundle": "results_margin/orphan/bundles/b4_8_t0",
+   "n_states": 7,
+   "n_obs": 11,
+   "n_inputs_per_state": 14,
+   "model_w0_standalone": 37,
+   "bound": {
+    "W0": 37,
+    "W5": 117
+   }
+  },
+  {
+   "name": "taxi_B_200",
+   "bundle": "results_margin/taxi/bundles/taxi_B_200",
+   "n_states": 1,
+   "n_obs": 275,
+   "n_inputs_per_state": 278,
+   "model_w0_standalone": null,
+   "bound": {
+    "W0": 16,
+    "W5": 61
+   }
+  },
+  {
+   "name": "taxi_A_300",
+   "bundle": "results_margin/taxi/bundles/taxi_A_300",
+   "n_states": 1,
+   "n_obs": 320,
+   "n_inputs_per_state": 323,
+   "model_w0_standalone": null,
+   "bound": {
+    "W0": 17,
+    "W5": 62
+   }
+  }
+ ],
+ "empty_bound": {
+  "W0": 5,
+  "W5": 10
+ },
+ "cflags": [
+  "--target=thumbv7em-none-eabi",
+  "-mcpu=cortex-m4",
+  "-mthumb",
+  "-Os",
+  "-ffreestanding",
+  "-fno-builtin",
+  "-fno-unwind-tables",
+  "-fno-asynchronous-unwind-tables",
+  "-Wall",
+  "-Wextra",
+  "-Werror"
+ ],
+ "layout": {
+  "results_symbol_addr": 536870912,
+  "results_size_bytes": 1228,
+  "n_ctrl": 12,
+  "n_cfg": 4
+ }
+}

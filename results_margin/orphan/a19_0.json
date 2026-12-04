@@ -1,0 +1,1 @@
+[{"inst": 0, "ref": "resolved", "ref_value": 10, "new": {"status": "EXACT", "value": 10, "lower_bound": null, "certificate": "verified_on_observed_edges", "scope": {"n_edges": 35, "n_hidden": 36, "env": "relay6/501", "theta": 0.0, "n_relaxed": 0, "search_limit": 20, "timeout_s": 300}, "evidence": {}, "reason": null}, "ok": true}]

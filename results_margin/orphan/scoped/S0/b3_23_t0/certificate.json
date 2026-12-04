@@ -1,0 +1,79 @@
+{
+ "claims": {
+  "K": 4,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 1.0,
+  "succ_model": 1.0,
+  "theta": 0.0,
+  "thumb_max_instr": 15,
+  "thumb_rodata": 48,
+  "thumb_text": 54,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 524
+ },
+ "files": {
+  "controller.c": "9da93cea28198c7324f188320b41352cfbb0059af321ed2cf52be6c3ebadb508",
+  "controller.json": "b8bae2f46feb0011f170b57a8e6e3c0b0cfabdda08f0e082fbfa9e1feb0c2830",
+  "edges.json": "7bb83f2a242e4b313d0b59478f7aaf54adeac158bc419bdd327221d7129a99b4"
+ },
+ "name": "b3_23_t0",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "c9d281f424114de44ab78063e9e85c1b12f676ec1dfe649982212841e193d3e7"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "CERTIFIED_REACHABLE_COMPLETE",
+  "domain": {
+   "hash": "45a180cde6cc05a41a6ccbbfea61dd54a144c4933e859724309ff10bd3e4c834",
+   "kind": "explicit",
+   "n_starts": 2,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 13,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": false
+ }
+}

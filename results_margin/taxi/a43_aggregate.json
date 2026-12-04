@@ -1,0 +1,38 @@
+{
+ "evaluable": 20,
+ "pooled": {
+  "s0_fail": 1059,
+  "s0_success": 441,
+  "n": 1500,
+  "H43a": 0.7507082152974505,
+  "H43c": 1.0,
+  "s0_unsafe_rate": 0.706,
+  "s3_unsafe_rate": 0.028,
+  "s3_halt_rate": 0.6793333333333333,
+  "s3_success_rate": 0.2926666666666667,
+  "s0_success_rate": 0.294,
+  "s1_success_rate": 0.0,
+  "s2_success_rate": 0.36666666666666664,
+  "s2_unsafe_rate": 0.6333333333333333,
+  "H43b_ratio": 0.039660056657223795
+ },
+ "boot_CI": {
+  "H43a": [
+   0.6807122047976198,
+   0.8123251508078738
+  ],
+  "H43b_ratio": [
+   0.0020301495182531108,
+   0.0854723707664884
+  ],
+  "H43c": [
+   1.0,
+   1.0
+  ]
+ },
+ "validity": true,
+ "H43a_ok": false,
+ "H43b_ok": true,
+ "H43c_ok": false,
+ "verdict": "ECHEC"
+}

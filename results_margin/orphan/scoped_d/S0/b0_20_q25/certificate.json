@@ -1,0 +1,110 @@
+{
+ "claims": {
+  "K": 1,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 0.5,
+  "succ_model": 0.5,
+  "theta": 0.314799405040523,
+  "thumb_max_instr": 10,
+  "thumb_rodata": 6,
+  "thumb_text": 30,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.5
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 521
+ },
+ "files": {
+  "controller.c": "a1c69c25b1e0ed3ee31b5f7d03f2fb01aa9e238d7b02aab8f36374bab0af2ffb",
+  "controller.json": "ba73a444adf413dd978f44caf3da470eaf6598dec0a260af5ea08d127c45307a",
+  "edges.json": "01ae5ad72279ddf2c26257bb38b21a3e3cc91c1c400108a957cddd0ba6e4e18a"
+ },
+ "name": "b0_20_q25",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "df230645d1b6d6b823a0894578f450b321e399c88e7911bba1b96f95622b368e"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "NOT_CERTIFIED_OUTSIDE_CONSTRAINED_DOMAIN",
+  "disturbance": {
+   "entries": [
+    {
+     "closure_certified": false,
+     "k": 1,
+     "kind": "N3",
+     "n_reachable_cells": 6,
+     "unknown_obs_reached": true
+    },
+    {
+     "closure_certified": false,
+     "k": 2,
+     "kind": "N3",
+     "n_reachable_cells": 6,
+     "unknown_obs_reached": true
+    },
+    {
+     "eps": 0.05,
+     "kind": "N1",
+     "p_mean": "0.500000",
+     "p_min": "0.000000"
+    },
+    {
+     "eps": 0.2,
+     "kind": "N1",
+     "p_mean": "0.500000",
+     "p_min": "0.000000"
+    }
+   ],
+   "protocol_id": "A58-1"
+  },
+  "domain": {
+   "hash": "45a180cde6cc05a41a6ccbbfea61dd54a144c4933e859724309ff10bd3e4c834",
+   "kind": "explicit",
+   "n_starts": 2,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 6,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": true
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "verdict": "PASS (etapes ignorees : a55_an)",
+ "date": "2026-12-04 11:16",
+ "stages": [
+  {
+   "stage": "freeze-check",
+   "status": "PASS",
+   "detail": "architecture gelee intacte (PARTIEL : test golden non rejoue, cle privee de test absente du depot public)",
+   "seconds": 0
+  },
+  {
+   "stage": "a50_t1",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 4.5
+  },
+  {
+   "stage": "a50_t5",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 139.0
+  },
+  {
+   "stage": "a51_m",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 6.6
+  },
+  {
+   "stage": "a58 core",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 1.2
+  },
+  {
+   "stage": "a58 mc",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 12.2
+  },
+  {
+   "stage": "a52_an",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 0.1
+  },
+  {
+   "stage": "a53_an",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 0.1
+  },
+  {
+   "stage": "a54_an",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 0.8
+  },
+  {
+   "stage": "a55_an",
+   "status": "SKIPPED",
+   "detail": "entree absente : results_margin/rl18/gru_0.npz",
+   "seconds": 0
+  },
+  {
+   "stage": "a56_an",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 0.1
+  },
+  {
+   "stage": "a58_an",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 0.0
+  },
+  {
+   "stage": "a58_t2_an",
+   "status": "PASS",
+   "detail": "sortie identique a la reference ; faits de tete presents",
+   "seconds": 0.0
+  },
+  {
+   "stage": "selftest:perturbation A54",
+   "status": "PASS",
+   "detail": "perturbation detectee (ECHEC de la garde attendu et obtenu)",
+   "seconds": 0
+  },
+  {
+   "stage": "selftest:perturbation A52",
+   "status": "PASS",
+   "detail": "detectee",
+   "seconds": 0
+  }
+ ],
+ "not_covered": [
+  "extraction/GRU (a52_job..a56_job) : heures, dependants des poids GRU stockes ; seules les analyses sur resultats stockes sont rejouees",
+  "A32bis : validation materielle (carte Cortex-M4) : non automatisable",
+  "L1 : lecteurs externes : non automatisable",
+  "adequation de D aux departs reels du systeme : hors perimetre"
+ ]
+}

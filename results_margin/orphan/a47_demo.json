@@ -1,0 +1,10412 @@
+[
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 0,
+  "name": "b0_12_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   1,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   1,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   1,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   1,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   0,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 1,
+  "name": "b0_16_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   1,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   1,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   1,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   1,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   6,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 2,
+  "name": "b0_1_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   2,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   2,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   2,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   2,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   2,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 3,
+  "name": "b0_22_q25",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 4,
+  "name": "b0_23_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F1",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F1n",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F2",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F2n",
+  "cell": [
+   1,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F4",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 5,
+  "name": "b0_5_t0",
+  "K": 5,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 6,
+  "name": "b0_7_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   1,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   1,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   1,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   1,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 7,
+  "name": "b0_8_q25",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F1",
+  "cell": [
+   1,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F1n",
+  "cell": [
+   1,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F2",
+  "cell": [
+   1,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F2n",
+  "cell": [
+   1,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F4",
+  "cell": [
+   0,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 8,
+  "name": "b1_0_t0",
+  "K": 5,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   6,
+   5
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   6,
+   5
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   6,
+   5
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   6,
+   5
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   5,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 9,
+  "name": "b1_10_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   6,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   6,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   6,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   6,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   0,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 10,
+  "name": "b1_11_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   4
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   4
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   4
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   4
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 11,
+  "name": "b1_14_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   5,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   5,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   5,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   5,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   4,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 12,
+  "name": "b1_17_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   3,
+   4
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 13,
+  "name": "b1_19_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 14,
+  "name": "b1_21_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   2,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 15,
+  "name": "b1_22_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 16,
+  "name": "b1_23_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 17,
+  "name": "b1_2_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 18,
+  "name": "b1_4_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   11
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function",
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 19,
+  "name": "b1_7_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F1",
+  "cell": [
+   2,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F1n",
+  "cell": [
+   2,
+   0
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F2",
+  "cell": [
+   2,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F2n",
+  "cell": [
+   2,
+   0
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F4",
+  "cell": [
+   1,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 20,
+  "name": "b3_0_t0",
+  "K": 5,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   2,
+   5
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   2,
+   5
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   2,
+   5
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   2,
+   5
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   1,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function",
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 21,
+  "name": "b3_14_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   0,
+   2
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 22,
+  "name": "b3_19_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 23,
+  "name": "b3_21_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 24,
+  "name": "b3_22_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   1,
+   4
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   1,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 25,
+  "name": "b3_2_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 26,
+  "name": "b3_5_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 27,
+  "name": "b3_6_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   13
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   13
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   13
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   13
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   2,
+   9
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 28,
+  "name": "b3_7_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F1",
+  "cell": [
+   3,
+   5
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F1n",
+  "cell": [
+   3,
+   5
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F2",
+  "cell": [
+   3,
+   5
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F2n",
+  "cell": [
+   3,
+   5
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F4",
+  "cell": [
+   3,
+   2
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 29,
+  "name": "b3_8_t0",
+  "K": 6,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   1,
+   7
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   1,
+   7
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   1,
+   7
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   1,
+   7
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   0,
+   8
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 30,
+  "name": "b4_0_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 31,
+  "name": "b4_11_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   3,
+   9
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 32,
+  "name": "b4_16_t0",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F1",
+  "cell": [
+   3,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F1n",
+  "cell": [
+   3,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F2",
+  "cell": [
+   3,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F2n",
+  "cell": [
+   3,
+   7
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F4",
+  "cell": [
+   3,
+   4
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 33,
+  "name": "b4_17_t0",
+  "K": 6,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   4,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   4,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   4,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   4,
+   6
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   2,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 34,
+  "name": "b4_1_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   3,
+   4
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   3,
+   4
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   3,
+   4
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   3,
+   4
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   2,
+   5
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 35,
+  "name": "b4_3_q25",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F1",
+  "cell": [
+   2,
+   1
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F1n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F2",
+  "cell": [
+   2,
+   1
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F2n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F4",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 36,
+  "name": "b4_5_q25",
+  "K": 5,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F1",
+  "cell": [
+   2,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F1n",
+  "cell": [
+   2,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F2",
+  "cell": [
+   2,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F2n",
+  "cell": [
+   2,
+   3
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F4",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 37,
+  "name": "b4_6_q25",
+  "K": 4,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   5,
+   4
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   5,
+   4
+  ],
+  "det": false,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   5,
+   4
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   5,
+   4
+  ],
+  "det": false,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   3,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "closure",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 38,
+  "name": "b4_7_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F1",
+  "cell": [
+   0,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F1n",
+  "cell": [
+   0,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "closure",
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F2",
+  "cell": [
+   0,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F2n",
+  "cell": [
+   0,
+   10
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F4",
+  "cell": [
+   0,
+   5
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": false,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "relay6",
+  "i": 39,
+  "name": "b4_8_t0",
+  "K": 7,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 0,
+  "name": "s0_0_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   5,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   5,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   5,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   5,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   5,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 1,
+  "name": "s0_10_q25",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 2,
+  "name": "s0_11_t0",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 3,
+  "name": "s0_1_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 4,
+  "name": "s0_3_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   2,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 5,
+  "name": "s0_8_q25",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 6,
+  "name": "s0_9_t0",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   1
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 7,
+  "name": "s1_0_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   4,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   4,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   4,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   4,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   4,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 8,
+  "name": "s1_11_q25",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 9,
+  "name": "s1_1_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 10,
+  "name": "s1_2_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 11,
+  "name": "s1_3_t0",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   7,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   7,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   7,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   7,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   7,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 12,
+  "name": "s1_9_q25",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 13,
+  "name": "s2_0_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 14,
+  "name": "s2_10_t0",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   3,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 15,
+  "name": "s2_11_t0",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   0,
+   0
+  ],
+  "det": true,
+  "B2": false,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 16,
+  "name": "s2_2_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F1",
+  "cell": [
+   1,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F1n",
+  "cell": [
+   1,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F2",
+  "cell": [
+   1,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F2n",
+  "cell": [
+   1,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F4",
+  "cell": [
+   1,
+   0
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 17,
+  "name": "s2_3_q25",
+  "K": 3,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   2,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 18,
+  "name": "s2_8_t0",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F0",
+  "cell": null,
+  "det": null,
+  "B2": false,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": []
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F1",
+  "cell": [
+   5,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F1n",
+  "cell": [
+   5,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "fidelity_edges",
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F2",
+  "cell": [
+   5,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F2n",
+  "cell": [
+   5,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F3",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "c_regeneration"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F4",
+  "cell": [
+   5,
+   1
+  ],
+  "det": true,
+  "B2": true,
+  "B1": false,
+  "B0e": true,
+  "B0s": true,
+  "failed": [
+   "function"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F5a",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "implementation_thumb"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F5b",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": false,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "minimality"
+  ]
+ },
+ {
+  "dom": "seqmem2",
+  "i": 19,
+  "name": "s2_9_t0",
+  "K": 8,
+  "cls": "F6",
+  "cell": null,
+  "det": null,
+  "B2": true,
+  "B1": true,
+  "B0e": false,
+  "B0s": false,
+  "failed": [
+   "authenticity"
+  ]
+ }
+]

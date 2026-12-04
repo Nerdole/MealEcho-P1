@@ -1,0 +1,13 @@
+paquets: 134
+S1x calculés: 117 | non calculés (A52): 17 | timeout cette fois: 0 | reproduction M identique à A52: 117 / 117
+P1 accord par départ E0: 73.8% (273/370) | Δ=0: 72/134 paquets
+[tous] S0x E1 dégradés (111, 134), Δ médian -21.2 | S0x EH dégradés (122, 134), Δ médian -28.1
+[t0] S0x E1 dégradés (50, 67), Δ médian -20.0 | S0x EH dégradés (60, 67), Δ médian -27.1
+[q25] S0x E1 dégradés (61, 67), Δ médian -30.0 | S0x EH dégradés (62, 67), Δ médian -28.7
+[tous] S1x S1: |Δ|<5 58/117, Δ médian -8.3 | S1x EH dégradés (63, 117), Δ médian -7.8
+[t0] S1x S1: |Δ|<5 50/50, Δ médian 0.0 | S1x EH dégradés (17, 50), Δ médian -2.1
+[q25] S1x S1: |Δ|<5 8/67, Δ médian -20.8 | S1x EH dégradés (46, 67), Δ médian -11.1
+P5 Δ_EH(S1x) - Δ_EH(S0x) apparié: médiane 14.9 pts | S0x EH médian (mêmes paquets) -28.7, S1x EH médian -7.8
+P6 Spearman covH vs Δ_EH (S1x): -0.534 n= 117
+P7 S0x EH contrôleur réussit/GRU échoue: 5.5% des départs ; GRU réussit/contrôleur échoue: 32.5% | GRU succès médian 0.35, contrôleur 0.11
+P7 S1x EH contrôleur réussit/GRU échoue: 13.8% des départs ; GRU réussit/contrôleur échoue: 20.0% | GRU succès médian 0.35, contrôleur 0.24

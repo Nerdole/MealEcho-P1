@@ -1,0 +1,132 @@
+{
+ "a": "206/206",
+ "b": "20/20",
+ "c": "20/20",
+ "c_detail": [
+  [
+   0,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w0: revendique 29 != recalcule 28"
+  ],
+  [
+   1,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w5: revendique 96 != recalcule 97"
+  ],
+  [
+   2,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w0: revendique 56 != recalcule 28"
+  ],
+  [
+   3,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w5: revendique 0 != recalcule 117"
+  ],
+  [
+   4,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w0: revendique -28 != recalcule 28"
+  ],
+  [
+   5,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w5: type invalide"
+  ],
+  [
+   6,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w0: type invalide"
+  ],
+  [
+   7,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w5: type invalide"
+  ],
+  [
+   8,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w0: type invalide"
+  ],
+  [
+   9,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w5: type invalide"
+  ],
+  [
+   10,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w0: type invalide"
+  ],
+  [
+   11,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w5: revendique 70000 != recalcule 70"
+  ],
+  [
+   12,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w0: revendique 1000000020 != recalcule 20"
+  ],
+  [
+   13,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w5: revendique 1000000000000000000000000000000 !="
+  ],
+  [
+   14,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w0: type invalide"
+  ],
+  [
+   15,
+   "FAIL",
+   "INVALID",
+   "thumb_wcet_w5: type invalide"
+  ],
+  [
+   16,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w0: revendique 13 != recalcule 27"
+  ],
+  [
+   17,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w5: revendique 99 != recalcule 97"
+  ],
+  [
+   18,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w0: revendique -1 != recalcule 27"
+  ],
+  [
+   19,
+   "FAIL",
+   "MISMATCH",
+   "thumb_wcet_w5: revendique 92 != recalcule 97"
+  ]
+ ],
+ "b_details": [
+  "borne recalculee: W=0 28, W=5 98 cycles (modele statique, non valide sur materiel)",
+  "borne recalculee: W=0 27, W=5 97 cycles (modele statique, non valide sur materiel)",
+  "borne recalculee: W=0 28, W=5 103 cycles (modele statique, non valide sur materiel)"
+ ]
+}

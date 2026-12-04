@@ -1,0 +1,93 @@
+{
+ "claims": {
+  "K": 6,
+  "cflags": [
+   "--target=thumbv7em-none-eabi",
+   "-mcpu=cortex-m4",
+   "-mthumb",
+   "-Os",
+   "-ffreestanding",
+   "-fno-builtin",
+   "-fno-unwind-tables",
+   "-fno-asynchronous-unwind-tables",
+   "-Wall",
+   "-Wextra",
+   "-Werror"
+  ],
+  "closure_status": "CERTIFIED_REACHABLE_COMPLETE",
+  "generalization": "NOT_TESTED",
+  "n_commands": 5,
+  "ram_static": 0,
+  "succ_cert": 1.0,
+  "succ_model": 1.0,
+  "theta": 0.0,
+  "thumb_max_instr": 15,
+  "thumb_rodata": 144,
+  "thumb_text": 54,
+  "toolchain": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "touch": 0.0
+ },
+ "env": {
+  "backend": "relay6",
+  "seed": 509
+ },
+ "files": {
+  "controller.c": "4d8b0f2e720b3169d662a40d863f0bab11f227366ef5440a456a8aed7400bb8f",
+  "controller.json": "e434c95994678e8fee2054377150dae19eecba57dbcda0480b385c529fa83393",
+  "edges.json": "2760e7a8bd471947442f9501fb8fa2e45a7961b77b7a48b2444cfb7dba5c4b95"
+ },
+ "name": "b3_8_t0",
+ "provenance": {
+  "note": "non verifiable depuis le paquet",
+  "policy_weights_sha256": "c9d281f424114de44ab78063e9e85c1b12f676ec1dfe649982212841e193d3e7"
+ },
+ "scope": {
+  "assumptions": [
+   "environnement fini et deterministe",
+   "observation = env.out(etat)",
+   "atteignabilite exhaustive du graphe produit, sans horizon",
+   "observation inconnue du controleur : commande 0, etat inchange (cellule non declaree)",
+   "portee limitee aux departs listes dans domain.starts"
+  ],
+  "closure_status_D": "CERTIFIED_REACHABLE_COMPLETE",
+  "domain": {
+   "hash": "8749ed5df2945f890b98dcb43ca5263f1a74d3100ebf9330a90b500925e59eb6",
+   "kind": "explicit",
+   "n_starts": 4,
+   "starts": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "n_reachable_cells": 37,
+  "n_undeclared_reached": 0,
+  "protocol_id": "A50-1",
+  "unknown_obs_reached": false
+ }
+}

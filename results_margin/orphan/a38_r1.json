@@ -1,0 +1,33 @@
+{
+ "streams": 20000,
+ "gru_fail": 484,
+ "events_req0": 484,
+ "events_total_at_risk": 484,
+ "rows": 579310,
+ "overlap_with_A37_pop": 0,
+ "beta_z": -0.9912284639851578,
+ "OR_per_sd": 0.371120502702232,
+ "p_wald": 0.0,
+ "OR_wald_ci": [
+  0.35848431311935375,
+  0.3842021044867909
+ ],
+ "OR_boot_ci": [
+  0.34516821768354244,
+  0.3872636023321514
+ ],
+ "decile_events": [
+  484,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "ctrl_success": 1.0,
+ "ctrl_success_on_gru_fail": 1.0
+}
