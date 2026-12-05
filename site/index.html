@@ -1,0 +1,181 @@
+<title>Mealecho</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: one reading column; the tables and the two demos are the only wide elements. */
+:root{--bg:#f4f6f7;--panel:#ffffff;--fg:#17212b;--mute:#566371;--line:#d5dce1;--a:#0e6b78;--b:#c1531a;--ok:#1f7a4d;--bad:#b3342b;--code:#e9eef1;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161b;--panel:#171f26;--fg:#e8edf0;--mute:#9aa7b2;--line:#2c3740;--a:#52b6c4;--b:#f09a63;--ok:#6cc58c;--bad:#ee7b70;--code:#1f2a33;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10161b;--panel:#171f26;--fg:#e8edf0;--mute:#9aa7b2;--line:#2c3740;--a:#52b6c4;--b:#f09a63;--ok:#6cc58c;--bad:#ee7b70;--code:#1f2a33;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);padding-block:36px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:800px;margin:0 auto}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+h1{font:600 clamp(30px,6vw,44px)/1.1 var(--sans);letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h2{font:600 22px/1.25 var(--sans);margin:48px 0 10px;text-wrap:balance}
+h3{font:600 15px/1.3 var(--sans);margin:18px 0 6px}
+p{margin:0 0 12px;max-width:66ch}.lede{font-size:19px;line-height:1.5;max-width:62ch}
+.mute{color:var(--mute)}.sm{font-size:14px}
+a{color:var(--a)}
+code,pre{font-family:var(--mono);font-size:13px}
+code{background:var(--code);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+pre{background:var(--code);padding:12px 14px;border-radius:6px;overflow-x:auto;margin:10px 0;line-height:1.5}
+nav.top{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;font-size:14px}
+.status{border-left:3px solid var(--b);padding:2px 0 2px 14px;margin:20px 0}
+.tw{overflow-x:auto;max-width:100%;margin:12px 0}
+table{border-collapse:collapse;font-size:14px;width:100%;min-width:560px}
+th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top;font-variant-numeric:tabular-nums}
+th{color:var(--mute);font-weight:500;font-size:13px}
+.tag{display:inline-block;font:500 11px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:0 6px;border:1px solid var(--line);border-radius:99px;color:var(--mute);white-space:nowrap}
+.t-obs{color:var(--ok);border-color:var(--ok)}.t-der{color:var(--a);border-color:var(--a)}.t-open{color:var(--b);border-color:var(--b)}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:16px 0}
+.demo h3{margin-top:0}
+.ctl{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:8px 0}
+select,input[type=file],button{font:inherit;font-size:14px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:10px 0}.pair>div{min-width:0;overflow-x:auto}
+.pair table{min-width:0;font-size:13px}
+.cellbtn{font:500 13px var(--mono);min-width:64px;text-align:left}
+.cellbtn.chg{background:var(--b);color:#fff;border-color:var(--b)}
+.res{font:500 14px var(--mono);margin:8px 0 2px}.EQUIVALENT{color:var(--ok)}.DIFFERENT,.INCOMPATIBLE_ALPHABETS{color:var(--bad)}
+.fp{font-family:var(--mono);font-size:13px;overflow-wrap:anywhere}
+ul.l{padding-left:20px;margin:8px 0;max-width:66ch}ul.l li{margin:6px 0}
+footer{margin-top:52px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+</style>
+
+<main>
+<p class="eyebrow">Mealecho · research prototype</p>
+<h1>Turn a learned policy into a machine you can compare, scope and replay</h1>
+<p class="lede">Mealecho compiles the behavior of a trained recurrent policy into a small Mealy automaton, generates C for it, and ships it as a signed package with a certificate that a frozen verifier recomputes.</p>
+<p class="status sm"><b>Status.</b> Not a product, not safety-certified. Results are on small synthetic tasks. Every number below is generated from files in the repository by <code>site/build.py</code>, and the page says where each one stops being true.</p>
+<nav class="top"><a href="#logic">Engineering logic</a><a href="#problems">Fundamental problems</a><a href="#beyond">Beyond usual approaches</a><a href="#demos">Two demos</a><a href="#limits">Limits</a><a href="#reproduce">Reproduce</a></nav>
+
+<h2 id="logic">The engineering logic</h2>
+<p>A trained network is a file of weights. Weights are hard to compare and say nothing about where the network can be trusted. Mealecho replaces that file, for a stated set of situations, by an explicit object with three properties: it is small enough to read, it can be compared with another one exactly, and it carries its own scope.</p>
+<div class="tw"><table>
+<tr><th>Stage</th><th>Produces</th><th>What is recomputed later</th></tr>
+<tr><td>1. Policy</td><td>A recurrent network (a GRU here). Its weight hash goes into the certificate.</td><td>Not recomputed: the weights are not in the package.</td></tr>
+<tr><td>2. Extraction</td><td>The hidden states reached from a set of starts, as edges (hidden node, observation, permitted commands, next node).</td><td>Edge conformity of the controller.</td></tr>
+<tr><td>3. Quotient</td><td>The minimal Mealy machine consistent with those edges: states, commands, transitions.</td><td>Function and closure of the machine.</td></tr>
+<tr><td>4. Scope</td><td>The starts the package covers, split into observed and certifiable, with a hash.</td><td>Membership of a start in the declared scope.</td></tr>
+<tr><td>5. Compile</td><td>Deterministic C and an emulated Thumb build, with their sizes.</td><td>The C is regenerated from the machine and compared.</td></tr>
+<tr><td>6. Certificate and signature</td><td>Claims (closure, success rate, tolerance, sizes, <code>generalization: NOT_TESTED</code>) and an ed25519 signature.</td><td>Authenticity and integrity of every file.</td></tr>
+</table></div>
+<p class="sm mute">The verifier is frozen by a manifest of hashes. That is why the code and the command line still use the earlier internal name <code>orphan</code>: renaming the package would change the frozen hashes.</p>
+
+<h2 id="problems">Fundamental, theoretical and design problems</h2>
+<p>Each row is a problem the design has to face, how it is treated, and whether it is closed. Most are not.</p>
+<div class="tw"><table>
+<tr><th>Problem</th><th>Treatment in Mealecho</th><th>Status</th></tr>
+<tr><td><b>What is the behavior of a network?</b> Weights are not behavior: very different weights can do the same thing.</td><td>Reduce to the minimal Mealy machine over the observed observations. Equal behavior means equivalent machines, checked on a canonical form.</td><td><span class="tag t-der">done, finite alphabet</span></td></tr>
+<tr><td><b>Is the minimal machine unique?</b> Only if the task fixes every output. With don't-care outputs several minimal machines exist, and minimizing such machines is known to be hard.</td><td>Exact mode keeps the command the network chose. A tolerant mode also keeps near-ties. On <code>parity</code> the tolerant mode splits 12 packages into 4 different machines.</td><td><span class="tag t-open">open</span></td></tr>
+<tr><td><b>Where does a claim apply?</b> A certificate that does not say where it stops is not a certificate.</td><td>A scope with two domains, observed and certifiable, and the cause of every exclusion.</td><td><span class="tag t-obs">measured, one environment</span></td></tr>
+<tr><td><b>How tolerant should extraction be?</b></td><td>A tolerance parameter. The study of a robust value found none.</td><td><span class="tag t-open">open</span></td></tr>
+<tr><td><b>Is the package faithful to the network?</b></td><td>Not checkable from the package: only a hash of the weights is kept. The verifier reports <code>fidelity_to_policy</code> as not verifiable from the bundle.</td><td><span class="tag t-open">open by design</span></td></tr>
+<tr><td><b>Who checks the checker?</b> The same code produces and verifies the packages.</td><td>A frozen verifier, a reproduction guard, fuzzing of the file formats, a sandboxed build. No independent reader has run it yet.</td><td><span class="tag t-open">open</span></td></tr>
+<tr><td><b>Does a small machine exist for real tasks?</b></td><td>A pre-registered attempt on a first public domain (Taxi) failed and is published in the repository.</td><td><span class="tag t-open">open</span></td></tr>
+</table></div>
+<h3>Design choices that follow</h3>
+<ul class="l">
+<li>A web page must never claim a package is verified. Verification stays in the command line, and pages only replay a result with its date.</li>
+<li>Numbers in pages and documents are generated from the stored files, because hand-copied numbers drift.</li>
+<li>No private signing key is in the repository. The packages carry signatures, and the public keys are in <code>results_margin/orphan/keys/</code>.</li>
+</ul>
+
+<h2 id="beyond">Where it goes beyond the usual approaches, and only there</h2>
+<p>These are comparisons by perimeter, not benchmarks. No head-to-head run against another tool has been made.</p>
+<div class="tw"><table>
+<tr><th>Usual approach</th><th>It answers</th><th>Where it stops</th><th>What Mealecho adds in this perimeter</th></tr>
+<tr><td>Hash or signature of the model file</td><td>Is this the file the publisher released?</td><td>Two trainings of the same task differ in every byte, and the hash says nothing about what the networks do.</td><td>A behavior fingerprint. Six separately trained networks, with hidden graphs of 504 to 1173 nodes, share one fingerprint. <span class="tag t-der">derived</span> Task <code>first</code>, one architecture.</td></tr>
+<tr><td>Signature and integrity checks on a package</td><td>Was it modified?</td><td>An edit that keeps the files consistent passes.</td><td>The verifier recomputes the C, the edges and the function. It detected 235 of 240 simulated faults, against 40 for signature and integrity alone. <span class="tag t-obs">observed</span> Faults made by the authors, Taxi domain.</td></tr>
+<tr><td>Sampling-based testing</td><td>Did it behave on the runs we tried?</td><td>It does not say which situations were left out.</td><td>A certificate carries its scope. The certifiable share of starts has a median of 20.8% over 67 instances, and 97.6% of the exclusions come from an observation never seen. <span class="tag t-obs">observed</span> It reports a small coverage plainly. Environment <code>relay6</code>.</td></tr>
+<tr><td>Formal verification of neural networks</td><td>Does a property hold on an input region?</td><td>A different object: it does not return a comparable machine of a recurrent policy.</td><td>Not compared. The two are complementary, not alternatives.</td></tr>
+<tr><td>Automata extraction from recurrent networks</td><td>Which machine does this network implement?</td><td>Extraction alone has no scope, no signed package and no replay.</td><td>The extraction is not new. The combination of quotient, scope, certificate and replay is what this repository tries.</td></tr>
+</table></div>
+
+<h2 id="demos">Two demos, in your browser</h2>
+<p>Both run the same comparison as <code>python -m orphan.behavior</code>, ported to JavaScript. The page checks its own port against the Python fingerprint when it loads: <b id="self">checking…</b></p>
+
+<div class="demo" id="d1"><h3>1. Same machine, different networks</h3>
+<p class="sm mute">Pick two of the six packages, or load a <code>controller.json</code> of your own. The tables are the files as stored. The fingerprint is computed after reduction to the minimal machine.</p>
+<div class="ctl"><label>A <select id="selA"></select></label><label>B <select id="selB"></select></label><label>your file <input type="file" id="file" accept=".json,application/json"></label></div>
+<div class="pair" id="pair1"></div><p class="res" id="res1"></p><p class="sm mute" id="note1"></p></div>
+
+<div class="demo" id="d2"><h3>2. Change one command</h3>
+<p class="sm mute">This is package <code>s0</code>. Click a command to flip it. A file hash would only say "different". The comparison says where.</p>
+<div class="pair" id="pair2"></div><div class="ctl"><button id="reset" type="button">Reset</button></div><p class="res" id="res2"></p><p class="sm mute" id="note2"></p></div>
+
+<h2 id="limits">What this does not show</h2>
+<ul class="l">
+<li><b>The task defines the machine.</b> The tasks here are specified by a machine of known size (3/2/8 states for first/parity/echo3). Agreement in exact mode is therefore expected. It checks the extraction, and it is not a finding about neural networks.</li>
+<li><b>One architecture and small tasks.</b> 78 packages on three memory tasks, a few stream lengths, three seeds each, plus six seeds on the first task.</li>
+<li><b>The fault batteries are made by the authors.</b> They test what the authors thought of.</li>
+<li><b>No independent reproduction, no measurement on a board, no external reader.</b></li>
+<li><b>Generalization is not tested</b> and fidelity to the original network is not verifiable from a package.</li>
+</ul>
+<h3>The open question</h3>
+<p>Is there a task where several different minimal machines solve the problem equally well? There, independent networks would either collapse onto one machine or spread over several. The tolerant-mode split on <code>parity</code> is where to look first.</p>
+
+<h2 id="reproduce">Reproduce</h2>
+<pre>git clone https://github.com/Nerdole/MealEcho-P1 &amp;&amp; cd MealEcho-P1
+python -m orphan.test_behavior           # the figures on this page
+python -m orphan.behavior diff results_margin/orphan/bundles_a42/s0_3_t0 \
+                               results_margin/orphan/bundles_a42/s109_3_t0
+python -m orphan.cli verify results_margin/orphan/scoped_d/S0/b0_10_t0 \
+       --pubkey results_margin/orphan/keys/A.pub.json
+python -m orphan.reproduce               # reproduction guard, a few minutes
+python site/build.py --check             # this page is up to date with the files</pre>
+<p class="sm mute">Read <code>STATUS.md</code> first. To report a falsification, use the issue template in the repository.</p>
+
+<footer>Sami Bena, author. Code under the MIT license. Cite with <code>CITATION.cff</code>. Page generated by <code>site/build.py</code> from the repository files, from the files of this commit.</footer>
+</main>
+
+<script>
+var D={"packages":[{"name":"s0_3_t0","obs":[[0,1,0],[0,0,0]],"cmd":[[0,0],[0,0],[1,1]],"nxt":[[2,1],[1,1],[2,2]],"s0":0,"hidden":1173},{"name":"s101_3_t0","obs":[[0,1,0],[0,0,0]],"cmd":[[0,0],[0,0],[1,1]],"nxt":[[2,1],[1,1],[2,2]],"s0":0,"hidden":1008},{"name":"s109_3_t0","obs":[[0,1,0],[0,0,0]],"cmd":[[0,0],[1,1],[0,0]],"nxt":[[1,2],[1,1],[2,2]],"s0":0,"hidden":504},{"name":"s110_3_t0","obs":[[0,1,0],[0,0,0]],"cmd":[[0,0],[1,1],[0,0]],"nxt":[[1,2],[1,1],[2,2]],"s0":0,"hidden":647},{"name":"s113_3_t0","obs":[[0,1,0],[0,0,0]],"cmd":[[0,0],[1,1],[0,0]],"nxt":[[1,2],[1,1],[2,2]],"s0":0,"hidden":1108},{"name":"s116_3_t0","obs":[[0,1,0],[0,0,0]],"cmd":[[0,0],[0,0],[1,1]],"nxt":[[2,1],[1,1],[2,2]],"s0":0,"hidden":989}],"expected":"4c7211a71409c156df5690e114d69789e184ffabe80287456ed2f9ade3ba7837"};
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+/* sha-256 */
+function sha256(str){var b=new TextEncoder().encode(str),K=[],H=[1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225],i,j,p=2,n=0;
+function fr(x){return((x-Math.floor(x))*4294967296)|0}
+while(n<64){var pr=true;for(i=2;i*i<=p;i++)if(p%i==0){pr=false;break}if(pr){K[n++]=fr(Math.pow(p,1/3))}p++}
+var l=b.length,nb=((l+9+63)>>6)<<6,m=new Uint8Array(nb);m.set(b);m[l]=128;var dv=new DataView(m.buffer);dv.setUint32(nb-4,l*8>>>0);dv.setUint32(nb-8,Math.floor(l/536870912));
+var w=new Array(64);function R(x,n){return(x>>>n)|(x<<(32-n))}
+for(var o=0;o<nb;o+=64){for(i=0;i<16;i++)w[i]=dv.getUint32(o+i*4);for(i=16;i<64;i++){var s0=R(w[i-15],7)^R(w[i-15],18)^(w[i-15]>>>3),s1=R(w[i-2],17)^R(w[i-2],19)^(w[i-2]>>>10);w[i]=(w[i-16]+s0+w[i-7]+s1)|0}
+var a=H.slice();for(i=0;i<64;i++){var S1=R(a[4],6)^R(a[4],11)^R(a[4],25),ch=(a[4]&a[5])^(~a[4]&a[6]),t1=(a[7]+S1+ch+K[i]+w[i])|0,S0=R(a[0],2)^R(a[0],13)^R(a[0],22),mj=(a[0]&a[1])^(a[0]&a[2])^(a[1]&a[2]),t2=(S0+mj)|0;a=[(t1+t2)|0,a[0],a[1],a[2],(a[3]+t1)|0,a[4],a[5],a[6]]}
+for(i=0;i<8;i++)H[i]=(H[i]+a[i])|0}
+return H.map(function(x){return("00000000"+(x>>>0).toString(16)).slice(-8)}).join("")}
+/* port of orphan/behavior.py */
+function py(o){return"["+o.join(", ")+"]"}
+function canonical(c){var O=c.obs.length,order=[],i;for(i=0;i<O;i++)order.push(i);order.sort(function(x,y){var a=py(c.obs[x]),b=py(c.obs[y]);return a<b?-1:a>b?1:0});
+var vals=order.map(function(i){return c.obs[i]}),cmd=c.cmd.map(function(r){return order.map(function(i){return r[i]})}),nxt=c.nxt.map(function(r){return order.map(function(i){return r[i]})}),s0=c.s0;
+var reach={},st=[s0];reach[s0]=1;while(st.length){var s=st.pop();for(var o=0;o<O;o++){var t=nxt[s][o];if(!reach[t]){reach[t]=1;st.push(t)}}}
+var R=Object.keys(reach).map(Number).sort(function(a,b){return a-b}),part={};R.forEach(function(s){part[s]=0});
+for(;;){var ids={},cnt=0,nw={};R.forEach(function(s){var k=part[s]+"|"+cmd[s].join(",")+"|"+nxt[s].map(function(x){return part[x]}).join(",");if(!(k in ids))ids[k]=cnt++;nw[s]=ids[k]});
+var d1={},d0={},n1=0,n0=0;R.forEach(function(s){if(!(nw[s] in d1)){d1[nw[s]]=1;n1++}if(!(part[s] in d0)){d0[part[s]]=1;n0++}});part=nw;if(n1==n0)break}
+var rep={};R.forEach(function(s){if(!(part[s] in rep))rep[part[s]]=s});var lab={},nl=0;lab[part[s0]]=nl++;var q=[rep[part[s0]]];
+while(q.length){var s2=q.shift();for(var o2=0;o2<O;o2++){var b=part[nxt[s2][o2]];if(!(b in lab)){lab[b]=nl++;q.push(rep[b])}}}
+var rows=Object.keys(rep).map(function(b){var s=rep[b];return{state:lab[b],cmd:cmd[s],nxt:nxt[s].map(function(x){return lab[part[x]]})}}).sort(function(a,b){return a.state-b.state});
+return{obs:vals,n:nl,rows:rows}}
+function fingerprint(c){var k=canonical(c),s='{"n_states":'+k.n+',"obs":'+JSON.stringify(k.obs)+',"table":['+k.rows.map(function(r){return'{"cmd":'+JSON.stringify(r.cmd)+',"nxt":'+JSON.stringify(r.nxt)+',"state":'+r.state+'}'}).join(",")+"]}";return{fp:sha256(s),n:k.n}}
+function diff(a,b){var ka=a.obs.map(function(o){return py(o)}),kb=b.obs.map(function(o){return py(o)});var sa=ka.slice().sort().join("|"),sb=kb.slice().sort().join("|");if(sa!=sb)return{verdict:"INCOMPATIBLE_ALPHABETS"};
+var keys=ka.slice().sort(),seen={},q=[[a.s0,b.s0]];seen[a.s0+","+b.s0]=[];
+while(q.length){var p=q.shift(),path=seen[p[0]+","+p[1]];for(var i=0;i<keys.length;i++){var oa=ka.indexOf(keys[i]),ob=kb.indexOf(keys[i]),ca=a.cmd[p[0]][oa],cb=b.cmd[p[1]][ob];
+if(ca!=cb)return{verdict:"DIFFERENT",seq:path.concat([keys[i]]),ca:ca,cb:cb};var nx=[a.nxt[p[0]][oa],b.nxt[p[1]][ob]],k=nx.join(",");if(!(k in seen)){seen[k]=path.concat([keys[i]]);q.push(nx)}}}
+return{verdict:"EQUIVALENT",n:Object.keys(seen).length}}
+function verdictText(d){if(d.verdict=="EQUIVALENT")return"EQUIVALENT: same commands on every sequence of these observations ("+d.n+" state pairs explored)";if(d.verdict=="DIFFERENT")return"DIFFERENT: shortest separating input "+d.seq.join(" then ")+", commands "+d.ca+" and "+d.cb;return"The observations are not the same, so the machines cannot be compared"}
+function rawTable(c,title,onclick,orig){var h="<h4 class='sm' style='margin:0 0 4px'>"+esc(title)+"</h4><table><tr><th>state</th>"+c.obs.map(function(o){return"<th>obs "+esc(py(o).replace(/, /g,","))+"<br>cmd → next</th>"}).join("")+"</tr>";
+for(var s=0;s<c.cmd.length;s++){h+="<tr><td>"+s+"</td>"+c.obs.map(function(o,j){var t=c.cmd[s][j]+" → "+c.nxt[s][j];if(onclick){return"<td><button type='button' class='cellbtn"+(orig&&orig.cmd[s][j]!=c.cmd[s][j]?" chg":"")+"' data-s='"+s+"' data-j='"+j+"'>"+t+"</button></td>"}return"<td class='fp'>"+t+"</td>"}).join("")+"</tr>"}return h+"</table>"}
+var P={};D.packages.forEach(function(p){P[p.name]=p});var mine=null;
+function opts(sel){sel.innerHTML=D.packages.map(function(p){return"<option>"+p.name+"</option>"}).join("")+(mine?"<option value='__mine'>your file</option>":"")}
+function get(v){return v=="__mine"?mine:P[v]}
+function render1(){var a=get($("selA").value),b=get($("selB").value),fa=fingerprint(a),fb=fingerprint(b);$("pair1").innerHTML="<div>"+rawTable(a,a.name)+"<p class='sm'>fingerprint <span class='fp'>"+fa.fp.slice(0,16)+"…</span><br>"+fa.n+" minimal states</p></div><div>"+rawTable(b,b.name)+"<p class='sm'>fingerprint <span class='fp'>"+fb.fp.slice(0,16)+"…</span><br>"+fb.n+" minimal states</p></div>";
+var d=diff(a,b);$("res1").className="res "+d.verdict;$("res1").textContent=verdictText(d);$("note1").textContent=(a.hidden&&b.hidden)?"Hidden graphs: "+a.hidden+" and "+b.hidden+" nodes.":""}
+var cur=null,orig=P[D.packages[0].name];
+function render2(){var d=diff(orig,cur),f=fingerprint(cur),fo=fingerprint(orig);$("pair2").innerHTML="<div>"+rawTable(cur,"copy of "+orig.name,true,orig)+"</div><div><p class='sm'>fingerprint of the original<br><span class='fp'>"+fo.fp.slice(0,16)+"…</span></p><p class='sm'>fingerprint of the copy<br><span class='fp'>"+f.fp.slice(0,16)+"…</span></p></div>";
+$("res2").className="res "+d.verdict;$("res2").textContent=verdictText(d);$("note2").textContent=d.verdict=="DIFFERENT"?"The fingerprints differ because the behavior differs. A change that leaves the behavior alone would not change the fingerprint.":"";
+document.querySelectorAll("#pair2 .cellbtn").forEach(function(b){b.onclick=function(){var s=+b.dataset.s,j=+b.dataset.j;cur.cmd[s][j]=1-cur.cmd[s][j];render2()}})}
+function reset(){cur=JSON.parse(JSON.stringify(orig));cur.name=orig.name;render2()}
+opts($("selA"));opts($("selB"));$("selA").value=D.packages[0].name;$("selB").value=D.packages[3].name;$("selA").onchange=$("selB").onchange=render1;
+$("file").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);var o=j.obs.map(function(x){return x.slice?x.slice():x});
+if(!(j.cmd&&j.nxt&&typeof j.initial_state=="number"))throw 0;mine={name:"your file",obs:o,cmd:j.cmd,nxt:j.nxt,s0:j.initial_state};var a=$("selA").value,b=$("selB").value;opts($("selA"));opts($("selB"));$("selA").value=a;$("selB").value="__mine";render1()}catch(x){$("note1").textContent="This file does not look like a controller.json (needs obs, cmd, nxt, initial_state)."}};r.readAsText(f)};
+$("reset").onclick=reset;render1();reset();
+(function(){var ok=true,exp=D.expected;D.packages.forEach(function(p){if(fingerprint(p).fp!=exp)ok=false});$("self").textContent=ok?"all six fingerprints match the Python value "+exp.slice(0,12)+"…":"MISMATCH with the Python fingerprint, do not trust the demos";$("self").style.color=ok?"var(--ok)":"var(--bad)"})();
+</script>
